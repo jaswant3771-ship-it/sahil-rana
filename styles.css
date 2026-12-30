@@ -1300,6 +1300,93 @@ textarea:focus {
   font-weight: 600;
 }
 
+/* Inline Programs Inside Existing Profile Layout */
+.inline-program-group + .inline-program-group {
+  margin-top: 10px;
+}
+
+.inline-program-heading {
+  font-size: 0.84rem;
+  color: var(--navy);
+  margin: 0 0 4px;
+}
+
+.inline-program-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.84rem;
+  color: #334155;
+  display: grid;
+  gap: 2px;
+}
+
+.inline-program-list a,
+.inline-catalog-wrap a {
+  color: var(--royal);
+  font-weight: 500;
+}
+
+.inline-program-list a:hover,
+.inline-catalog-wrap a:hover {
+  text-decoration: underline;
+}
+
+.inline-program-note {
+  color: var(--success);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.inline-catalog-wrap {
+  margin: 8px 0 0;
+  font-size: 0.82rem;
+}
+
+.modal-courses-inline {
+  margin-bottom: 18px;
+}
+
+.modal-programs-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0 12px;
+}
+
+.modal-programs-count {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--navy);
+  background: #e6eefc;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.modal-programs-panel {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #f8fafc;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+}
+
+.modal-action-stack {
+  display: grid;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.key-points-table th.kp-warn-th {
+  color: var(--crimson);
+  background: #fef2f2;
+}
+
+.key-points-table td.kp-warn-td {
+  color: #7f1d1d;
+  background: #fffafa;
+}
+
 .drawer-backdrop {
   justify-content: flex-end;
   padding: 0;

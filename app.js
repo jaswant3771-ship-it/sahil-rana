@@ -11,8 +11,8 @@ const UNIVERSITIES = [
     city: "London",
     russell: false,
     levels: ["UG", "PG"],
-    subjects: ["Business", "Engineering", "Health"],
-    intakes: ["January", "May", "September"],
+    subjects: ["Business", "Engineering", "Health", "Law"],
+    intakes: ["January", "April", "May", "September"],
     tuitionGBP: 13500,
     feesLabel: "£13,500 (after scholarship)",
     scholarship: "£4,000 fixed",
@@ -31,7 +31,36 @@ const UNIVERSITIES = [
     startDate: "26 May 2027",
     englishScore: "IELTS 6.0 / 5.5 | PTE 59 / 59",
     entryNote: "UG 60%, PG 55%. Waiver: 60% in English (CBSE/CISCE), 70% other state boards (except PB/HR/UP/UK/RAJ). MOI accepted within 7-year gap (2020 onwards degree, affiliated university).",
-    courses: ["Business & Management", "Computing & IT", "Health & Social Care", "Accounting & Finance"],
+    courses: [
+      "MBA (Master of Business Administration)",
+      "MSc International Management",
+      "MSc Social Care, Health and Wellbeing",
+      "MSc Software Engineering",
+      "LLM International Business Law"
+    ],
+    programGroups: [
+      {
+        title: "Available Programs",
+        intakeLabel: "April Intake",
+        items: [
+          { name: "MBA (Master of Business Administration)" },
+          { name: "MSc International Management" },
+          { name: "MSc Social Care, Health and Wellbeing" },
+          { name: "MSc Software Engineering" },
+          { name: "LLM International Business Law" }
+        ]
+      }
+    ],
+    ineligibleUniversities: [
+      "Kurukshetra University",
+      "Deen Bandhu Chhotu Ram University",
+      "Guru Nanak Dev University",
+      "Chaudhary Ranbir Singh University",
+      "Punjabi University Patiala",
+      "Guru Jambheshwar University",
+      "Jodhpur National University",
+      "University of Rajasthan"
+    ],
     highlight: "London campus with £4,000 fixed scholarship, no initial deposit, and flexible MOI acceptance.",
     keyPoints: [
       ["Interview Type", "One-to-one (2 chances)"],
@@ -39,7 +68,7 @@ const UNIVERSITIES = [
       ["English Waiver", "60% in English (CBSE, CISCE) & 70% in other state boards (except PB/HR/UP/UK/RAJ)"],
       ["MOI Accepted", "Yes — within 7-year gap (2020 onwards degree) from affiliated university"],
       ["Gap Accepted", "7 years (2020 onwards 12th)"],
-      ["Intakes", "Jan / Sept / May"],
+      ["Intakes", "Jan / April / May / Sept"],
       ["Campus", "London"],
       ["Fees (After Scholarship)", "£13,500"],
       ["Scholarship", "£4,000 fixed"],
@@ -78,7 +107,30 @@ const UNIVERSITIES = [
     startDate: "26 April 2027",
     englishScore: "UG: IELTS 6.0/5.5 (PTE 59/59) | PG: IELTS 6.5/6.0 (PTE 61/59)",
     entryNote: "UG 75%, PG 60%. Waiver: Min 70% in English (CBSE/CISCE & all state boards, except Punjab for UG). MOI accepted from only 6–7 Indian universities.",
-    courses: ["MSc Data Analysis", "MSc Engineering", "MSc Finance", "LLM International Commercial Law"],
+    courses: [
+      "Accounting, Finance and Management MSc",
+      "Business Analytics MSc",
+      "Digital Marketing and Analytics MSc",
+      "International Business MSc",
+      "MSc FinTech and RegTech",
+      "Mental Health Nursing Practice with Leadership",
+      "Strategic Marketing MSc"
+    ],
+    programGroups: [
+      {
+        title: "Available Programs",
+        intakeLabel: "April Intake",
+        items: [
+          { name: "Accounting, Finance and Management MSc" },
+          { name: "Business Analytics MSc" },
+          { name: "Digital Marketing and Analytics MSc" },
+          { name: "International Business MSc" },
+          { name: "MSc FinTech and RegTech" },
+          { name: "Mental Health Nursing Practice with Leadership" },
+          { name: "Strategic Marketing MSc" }
+        ]
+      }
+    ],
     highlight: "Low £3,000 refundable initial/CAS deposit and up to 10-year PG gap acceptance.",
     keyPoints: [
       ["Interview Type", "AI — 1 chance"],
@@ -105,7 +157,7 @@ const UNIVERSITIES = [
     russell: false,
     levels: ["UG", "PG"],
     subjects: ["Business", "Engineering", "Health", "Law"],
-    intakes: ["January", "May", "September"],
+    intakes: ["January", "February", "April", "May", "September"],
     tuitionGBP: 17250,
     feesLabel: "£17,250 (MBA: £18,500)",
     scholarship: "£2,500",
@@ -124,14 +176,36 @@ const UNIVERSITIES = [
     startDate: "26 April 2027",
     englishScore: "IELTS 6.5 / 6.0 | PTE 59 / 59",
     entryNote: "UG 50%, PG 55%. Waiver: 65% in English (except HR & PB). Gap: 2 years UG, up to 10 years PG on waiver.",
-    courses: ["MBA", "MSc Business Management", "MSc Data Science & IT", "LLB / LLM"],
+    courses: [
+      "Master of Business Administration (MBA)",
+      "MSc International Business Management",
+      "MSc Management"
+    ],
+    programGroups: [
+      {
+        title: "Middlesex University London — Master's Courses",
+        intakeLabel: "April Intake",
+        items: [
+          { name: "Master of Business Administration (MBA)" },
+          { name: "MSc International Business Management" },
+          { name: "MSc Management" }
+        ]
+      },
+      {
+        title: "Middlesex University London — Master's Courses",
+        intakeLabel: "February Intake",
+        items: [
+          { name: "Master of Business Administration (MBA)" }
+        ]
+      }
+    ],
     highlight: "London Hendon campus with 50% UG / 55% PG entry and 2–3 manual interview chances.",
     keyPoints: [
       ["Interview Type", "Manual (2–3 chances)"],
       ["Academic Percentage", "50% for UG, 55% for PG"],
       ["English Waiver", "65% in English (except HR & PB)"],
       ["Gap Accepted", "UG: 2 years | PG: up to 10 years on waiver"],
-      ["Intakes", "Jan / Sept / May"],
+      ["Intakes", "Jan / Feb / April / May / Sept"],
       ["Campus", "Hendon (London)"],
       ["Fees", "£17,250 (MBA: £18,500)"],
       ["Scholarship", "£2,500"],
@@ -171,7 +245,37 @@ const UNIVERSITIES = [
     startDate: "4 May 2027",
     englishScore: "IELTS 6.5 / 5.5 | PTE 61 / 59",
     entryNote: "PG 50%, UG 65% (within 2 years). Waiver: 65% English (CBSE/ICSE); State Board takes EA Test.",
-    courses: ["MSc International Business", "MBA", "MSc Computer Science", "MSc Public Health"],
+    courses: [
+      "Construction and Civil Engineering Management",
+      "Entrepreneurship MBA",
+      "Healthcare Leadership and Management",
+      "International Business Management",
+      "International Logistics and Supply Chain Management",
+      "International Project Management",
+      "Master of Business Administration MBA",
+      "Master of Business Administration MBA - Health and Social Care",
+      "Master of Business Administration MBA - International",
+      "Project Management"
+    ],
+    catalogUrl: "https://www.aru.ac.uk/study/postgraduate/subject-areas/management?startdate=May+2027",
+    programGroups: [
+      {
+        title: "Master's Courses",
+        intakeLabel: "May Intake 2027",
+        items: [
+          { name: "Construction and Civil Engineering Management", url: "https://www.aru.ac.uk/study/postgraduate/construction-and-civil-engineering-management" },
+          { name: "Entrepreneurship MBA", url: "https://www.aru.ac.uk/study/postgraduate/entrepreneurship" },
+          { name: "Healthcare Leadership and Management", url: "https://www.aru.ac.uk/study/postgraduate/healthcare-leadership-and-management" },
+          { name: "International Business Management", url: "https://www.aru.ac.uk/study/postgraduate/international-business-management" },
+          { name: "International Logistics and Supply Chain Management", url: "https://www.aru.ac.uk/study/postgraduate/supply-chain-management" },
+          { name: "International Project Management", url: "https://www.aru.ac.uk/study/postgraduate/international-project-management" },
+          { name: "Master of Business Administration MBA", url: "https://www.aru.ac.uk/study/postgraduate/master-of-business-administration-mba" },
+          { name: "Master of Business Administration MBA - Health and Social Care", url: "https://www.aru.ac.uk/study/postgraduate/master-of-business-administration-health-and-social-care" },
+          { name: "Master of Business Administration MBA - International", url: "https://www.aru.ac.uk/study/postgraduate/master-of-business-administration-international" },
+          { name: "Project Management", url: "https://www.aru.ac.uk/study/postgraduate/project-management" }
+        ]
+      }
+    ],
     highlight: "5 UK campuses, up to £4,000 scholarship (min 55%), 10-year gap, and £1,000 full-fee discount.",
     keyPoints: [
       ["Interview Type", "CAS Shield (EA manual)"],
@@ -245,7 +349,7 @@ const UNIVERSITIES = [
     russell: false,
     levels: ["UG", "PG"],
     subjects: ["Business", "Engineering", "Health", "Law"],
-    intakes: ["February", "May", "September"],
+    intakes: ["February", "April", "May", "June", "September", "October"],
     tuitionGBP: 13750,
     feesLabel: "£13,750 (after scholarship)",
     scholarship: "£3,500",
@@ -264,14 +368,83 @@ const UNIVERSITIES = [
     startDate: "19 April 2027",
     englishScore: "PG: IELTS 6.5/5.5, PTE 58/51, Duolingo 120/100 | UG: IELTS 6.5/5.5, PTE 51/51",
     entryNote: "UG 65%, PG 55%. Waiver: 75% English CBSE/ICSE (PG only). Full-fee payment gets 5% discount.",
-    courses: ["MBA", "MSc Digital Marketing", "MSc Computer Science", "MSc Health & Social Care"],
+    courses: [
+      "MBA with Placement",
+      "MA Luxury Hospitality Management",
+      "MA International Tourism and Aviation Management",
+      "MSc Cyber Security with Placement",
+      "MSc Information Systems with Placement",
+      "MSc Software Engineering with Placement",
+      "MSc Computer Science with Placement",
+      "MSc Applied Project Management",
+      "MSc Public Health",
+      "Extended MSc Digital Marketing",
+      "Extended MSc Finance and Accounting",
+      "Extended MSc Finance and Risk Management",
+      "Extended MSc Finance and Economics",
+      "Extended MSc International Business Management",
+      "Extended MBA Masters in Business Administration",
+      "Extended MA Human Resource Management",
+      "Extended MSc Applied Project Management",
+      "Extended MSc Civil and Environmental Engineering",
+      "Extended MSc Construction Project Management",
+      "Extended MSc Cyber Security",
+      "Extended MSc Health Informatics",
+      "Extended MSc Information Systems",
+      "Extended MSc Software Engineering",
+      "Extended MSc Food Business Management",
+      "Extended MA International Tourism and Aviation Management",
+      "Extended MA Luxury Hospitality Management",
+      "Extended MSc Digital Audio Engineering"
+    ],
+    programGroups: [
+      {
+        title: "Standard Courses",
+        intakeLabel: "April Intake",
+        items: [
+          { name: "MBA with Placement" },
+          { name: "MA Luxury Hospitality Management" },
+          { name: "MA International Tourism and Aviation Management" },
+          { name: "MSc Cyber Security with Placement" },
+          { name: "MSc Information Systems with Placement" },
+          { name: "MSc Software Engineering with Placement" },
+          { name: "MSc Computer Science with Placement" },
+          { name: "MSc Applied Project Management" },
+          { name: "MSc Public Health" }
+        ]
+      },
+      {
+        title: "Extended Courses",
+        intakeLabel: "June / Oct. Intake",
+        items: [
+          { name: "Extended MSc Digital Marketing" },
+          { name: "Extended MSc Finance and Accounting" },
+          { name: "Extended MSc Finance and Risk Management" },
+          { name: "Extended MSc Finance and Economics" },
+          { name: "Extended MSc International Business Management" },
+          { name: "Extended MBA Masters in Business Administration" },
+          { name: "Extended MA Human Resource Management" },
+          { name: "Extended MSc Applied Project Management" },
+          { name: "Extended MSc Civil and Environmental Engineering" },
+          { name: "Extended MSc Construction Project Management" },
+          { name: "Extended MSc Cyber Security" },
+          { name: "Extended MSc Health Informatics" },
+          { name: "Extended MSc Information Systems" },
+          { name: "Extended MSc Software Engineering" },
+          { name: "Extended MSc Food Business Management" },
+          { name: "Extended MA International Tourism and Aviation Management" },
+          { name: "Extended MA Luxury Hospitality Management" },
+          { name: "Extended MSc Digital Audio Engineering" }
+        ]
+      }
+    ],
     highlight: "West London campus, £250 refundable initial deposit, £3,500 scholarship & Duolingo accepted for PG.",
     keyPoints: [
       ["Interview Type", "Manual (2–3 chances)"],
       ["Academic Percentage", "65% for UG, 55% for PG"],
       ["English Waiver", "75% in English CBSE/ICSE (PG only)"],
       ["Gap Accepted", "UG: 2 years | PG: up to 10 years on waiver"],
-      ["Intakes", "Feb / Sept / May"],
+      ["Intakes", "Feb / April / May / June / Sept / Oct"],
       ["Campus", "West London"],
       ["Fees (After Scholarship)", "£13,750"],
       ["Scholarship", "£3,500"],
@@ -311,7 +484,38 @@ const UNIVERSITIES = [
     startDate: "—",
     englishScore: "IELTS 6.0 / 5.5 | PTE 59 / 59",
     entryNote: "PG 55%, UG 70% within 3 years. Waiver: 60% English CBSE/ICSE (except HR & PB).",
-    courses: ["MBA", "MSc Data Science", "MSc Project Management", "MSc Food Science & Technology"],
+    courses: [
+      "Advanced Computer Science Master's Degree - MSc",
+      "MBA General",
+      "MBA (Business Analytics)",
+      "MBA (Finance)",
+      "MBA (Health Sector Management)",
+      "MBA (Human Resources)",
+      "MBA (Marketing)",
+      "MBA (Project Management)",
+      "MBA (Sport Management)",
+      "MBA (Strategic Management)",
+      "MBA (Supply Chain and Logistics Management)"
+    ],
+    programGroups: [
+      {
+        title: "Master's Courses",
+        intakeLabel: "May Intake",
+        items: [
+          { name: "Advanced Computer Science Master's Degree - MSc", badge: "Placement Year" },
+          { name: "MBA General", badge: "Placement Year" },
+          { name: "MBA (Business Analytics)", badge: "Placement Year" },
+          { name: "MBA (Finance)", badge: "Placement Year" },
+          { name: "MBA (Health Sector Management)", badge: "Placement Year" },
+          { name: "MBA (Human Resources)", badge: "Placement Year" },
+          { name: "MBA (Marketing)", badge: "Placement Year" },
+          { name: "MBA (Project Management)", badge: "Placement Year" },
+          { name: "MBA (Sport Management)", badge: "Placement Year" },
+          { name: "MBA (Strategic Management)", badge: "Placement Year" },
+          { name: "MBA (Supply Chain and Logistics Management)", badge: "Placement Year" }
+        ]
+      }
+    ],
     highlight: "Affordable Cardiff city living, £2,500 scholarship, and £1,000 full-fee discount.",
     keyPoints: [
       ["Interview Type", "Manual (2 chances)"],
@@ -445,19 +649,88 @@ const UNIVERSITIES = [
     featured: false,
     image: "assets/campus-london.jpg",
     name: "Coventry University",
-    city: "Coventry & London",
+    city: "Coventry, London (Dagenham) & Scarborough",
     russell: false,
     levels: ["UG", "PG", "Foundation"],
     subjects: ["Business", "Engineering", "Health", "Law"],
-    intakes: ["September", "January", "May"],
+    intakes: ["September", "January", "May", "July"],
     tuitionGBP: 18600,
     feesLabel: "~£18,600/yr",
     ieltsWaiver: true,
     moiAccepted: false,
     noInitialDeposit: false,
     entryNote: "60%+ in Bachelor's / 60–65% in 12th; career-focused programs & waiver pathways.",
-    courses: ["MBA Global Business", "MSc Engineering Project Management", "MSc Computer Science", "MSc Public Health"],
-    highlight: "Hands-on teaching, multiple intakes, and a London campus option."
+    courses: [
+      "Professional Accounting BA",
+      "Financial Management and Accounting BA",
+      "Business Management and Leadership BA",
+      "Cloud Computing BSc",
+      "Applied Biosciences BSc",
+      "Cloud Computing (Accelerated) BSc",
+      "Tourism and Hospitality Management BA",
+      "Electro-Mechanical Engineering BEng",
+      "Early Childhood Development and Learning BA",
+      "Marketing and Public Relations BA",
+      "Law and Practice BA",
+      "Applied Psychology BSc",
+      "Cyber Security BSc",
+      "Public Health and Community Studies BA",
+      "Law and Practice LLB",
+      "Computing Science BSc",
+      "Health and Social Care BA",
+      "Primary Education and Teaching Studies BA"
+    ],
+    programGroups: [
+      {
+        title: "CU Coventry",
+        intakeLabel: "May & July Intake",
+        items: [
+          { name: "Professional Accounting BA" },
+          { name: "Financial Management and Accounting BA" },
+          { name: "Business Management and Leadership BA" },
+          { name: "Cloud Computing BSc" },
+          { name: "Applied Biosciences BSc" },
+          { name: "Cloud Computing (Accelerated) BSc" },
+          { name: "Tourism and Hospitality Management BA" },
+          { name: "Electro-Mechanical Engineering BEng" },
+          { name: "Early Childhood Development and Learning BA" },
+          { name: "Marketing and Public Relations BA" },
+          { name: "Law and Practice BA" }
+        ]
+      },
+      {
+        title: "CUG (Dagenham, London)",
+        intakeLabel: "May 2026 Intake",
+        items: [
+          { name: "Applied Biosciences BSc" },
+          { name: "Applied Psychology BSc" },
+          { name: "Cyber Security BSc" },
+          { name: "Public Health and Community Studies BA" },
+          { name: "Law and Practice LLB" },
+          { name: "Professional Accounting BA" },
+          { name: "Electro-Mechanical Engineering BEng" },
+          { name: "Business Management and Leadership BA" },
+          { name: "Cloud Computing BSc" },
+          { name: "Computing Science BSc" },
+          { name: "Health and Social Care BA" },
+          { name: "Primary Education and Teaching Studies BA" }
+        ]
+      },
+      {
+        title: "CU Scarborough",
+        intakeLabel: "May & July Intake",
+        items: [
+          { name: "Electro-Mechanical Engineering BEng" },
+          { name: "Public Health and Community Studies BA" },
+          { name: "Health and Social Care BA" },
+          { name: "Cyber Security BSc" },
+          { name: "Law and Practice LLB" },
+          { name: "Business Management and Leadership BA" },
+          { name: "Primary Education and Teaching Studies BA" }
+        ]
+      }
+    ],
+    highlight: "Hands-on teaching, multiple intakes, and CU Coventry, London (Dagenham) & Scarborough campuses."
   },
   {
     id: "greenwich",
@@ -634,6 +907,11 @@ function getFilteredUniversities() {
     if (state.waiverOnly && !u.ieltsWaiver) return false;
 
     if (q) {
+      const programText = (u.programGroups || []).flatMap((g) => [
+        g.title,
+        g.intakeLabel || "",
+        ...g.items.map((item) => item.name)
+      ]);
       const haystack = [
         u.name,
         u.code || "",
@@ -643,7 +921,8 @@ function getFilteredUniversities() {
         u.gapAccepted || "",
         u.interviewType || "",
         ...u.courses,
-        ...u.subjects
+        ...u.subjects,
+        ...programText
       ].join(" ").toLowerCase();
       if (!haystack.includes(q)) return false;
     }
@@ -672,6 +951,11 @@ const moiOnly = document.getElementById("moiOnly");
 const noInitialOnly = document.getElementById("noInitialOnly");
 const russellOnly = document.getElementById("russellOnly");
 const waiverOnly = document.getElementById("waiverOnly");
+
+function getProgramCount(u) {
+  if (!u.programGroups || u.programGroups.length === 0) return 0;
+  return u.programGroups.reduce((sum, g) => sum + g.items.length, 0);
+}
 
 function renderFeatured() {
   const featured = UNIVERSITIES.filter((u) => u.featured);
@@ -859,17 +1143,43 @@ function resetFilters() {
 // Modal
 const uniModal = document.getElementById("uniModal");
 const modalBody = document.getElementById("modalBody");
+const modalCard = uniModal.querySelector(".modal-card");
 
-function openModal(id) {
+function renderInlinePrograms(groups, catalogUrl) {
+  const showGroupHeading = groups.length > 1 || (groups[0] && groups[0].intakeLabel);
+  return `
+    ${groups.map((group) => `
+      <div class="inline-program-group">
+        ${showGroupHeading ? `<p class="inline-program-heading"><strong>${group.title}${group.intakeLabel ? ` (${group.intakeLabel})` : ""}</strong></p>` : ""}
+        <ol class="inline-program-list">
+          ${group.items.map((item) => `
+            <li>
+              ${item.url
+                ? `<a href="${item.url}" target="_blank" rel="noopener noreferrer">${item.name}</a>`
+                : item.name}${item.badge ? ` <span class="inline-program-note">(${item.badge})</span>` : ""}
+            </li>
+          `).join("")}
+        </ol>
+      </div>
+    `).join("")}
+    ${catalogUrl ? `<p class="inline-catalog-wrap"><a href="${catalogUrl}" target="_blank" rel="noopener noreferrer">Official Course List &rarr;</a></p>` : ""}
+  `;
+}
+
+function openModal(id, view = "profile") {
   const u = UNIVERSITIES.find((item) => item.id === id);
   if (!u) return;
   const saved = state.shortlist.includes(u.id);
+  const hasPrograms = u.programGroups && u.programGroups.length > 0;
+  const hasIneligible = u.ineligibleUniversities && u.ineligibleUniversities.length > 0;
+  const progCount = getProgramCount(u);
 
-  const detailsHTML = u.keyPoints
+  const profileContentHTML = u.keyPoints
     ? `
       <table class="key-points-table">
         <tbody>
           ${u.keyPoints.map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join("")}
+          ${hasIneligible ? `<tr><th class="kp-warn-th">Not Accepted Universities</th><td class="kp-warn-td">${u.ineligibleUniversities.join(", ")}</td></tr>` : ""}
         </tbody>
       </table>
     `
@@ -895,10 +1205,30 @@ function openModal(id) {
       <p style="font-size:0.9rem; margin-bottom:10px;"><strong>Typical Entry Criteria (India):</strong> ${u.entryNote}</p>
       <p style="font-size:0.9rem; margin-bottom:6px;"><strong>Popular Courses:</strong></p>
       <ul style="padding-left:18px; font-size:0.9rem; color:#475569; margin-bottom:18px;">
-        ${u.courses.map((c) => `<li>${c}</li>`).join("")}
+        ${u.courses.slice(0, 4).map((c) => `<li>${c}</li>`).join("")}
       </ul>
     `;
 
+  const programsContentHTML = hasPrograms
+    ? `
+      <div class="modal-programs-toolbar">
+        <button type="button" class="btn btn-outline btn-sm" id="modalBackBtn">&larr; Back to Profile</button>
+        <span class="modal-programs-count">${progCount} Programs</span>
+      </div>
+      <div class="modal-programs-panel">
+        ${renderInlinePrograms(u.programGroups, u.catalogUrl)}
+      </div>
+      ${hasIneligible ? `
+        <table class="key-points-table" style="margin-top:12px;">
+          <tbody>
+            <tr><th class="kp-warn-th">Not Accepted Universities</th><td class="kp-warn-td">${u.ineligibleUniversities.join(", ")}</td></tr>
+          </tbody>
+        </table>
+      ` : ""}
+    `
+    : profileContentHTML;
+
+  const isProgramsView = view === "programs" && hasPrograms;
   const img = u.image || "assets/campus-london.jpg";
   modalBody.innerHTML = `
     <div class="modal-banner">
@@ -915,16 +1245,28 @@ function openModal(id) {
       </div>
     </div>
     <p style="font-size:0.93rem; color:#334155;">${u.highlight}</p>
-    ${detailsHTML}
-    <button type="button" class="btn btn-full ${saved ? "btn-saved" : "btn-primary"}" id="modalShortlistBtn">
-      ${saved ? "&#10003; Shortlisted (Click to Remove)" : "+ Add to Shortlist"}
-    </button>
+    ${isProgramsView ? programsContentHTML : profileContentHTML}
+    <div class="modal-action-stack">
+      ${hasPrograms && !isProgramsView ? `<button type="button" class="btn btn-outline btn-full" id="modalProgramsBtn">View Programs (${progCount})</button>` : ""}
+      <button type="button" class="btn btn-full ${saved ? "btn-saved" : "btn-primary"}" id="modalShortlistBtn">
+        ${saved ? "&#10003; Shortlisted (Click to Remove)" : "+ Add to Shortlist"}
+      </button>
+    </div>
   `;
   uniModal.classList.remove("hidden");
+  if (modalCard) modalCard.scrollTop = 0;
 
+  const programsBtn = document.getElementById("modalProgramsBtn");
+  if (programsBtn) {
+    programsBtn.addEventListener("click", () => openModal(u.id, "programs"));
+  }
+  const backBtn = document.getElementById("modalBackBtn");
+  if (backBtn) {
+    backBtn.addEventListener("click", () => openModal(u.id, "profile"));
+  }
   document.getElementById("modalShortlistBtn").addEventListener("click", () => {
     toggleShortlist(u.id);
-    openModal(u.id);
+    openModal(u.id, isProgramsView ? "programs" : "profile");
   });
 }
 
