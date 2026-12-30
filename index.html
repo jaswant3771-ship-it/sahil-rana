@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sahil Rana — UK Study Portal for Indian Students</title>
+  <link rel="icon" type="image/jpeg" href="assets/sr-logo.jpg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -11,15 +12,15 @@
   <header class="site-header">
     <div class="container nav-row">
       <a href="#top" class="brand" aria-label="Sahil Rana Home">
-        <span class="brand-mark" aria-hidden="true">SR</span>
+        <img src="assets/sr-logo.jpg" alt="Sahil Rana Logo" class="brand-logo-img">
         <span class="brand-text">Sahil <strong>Rana</strong> <small class="brand-sub">UK Study</small></span>
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-        <a href="#finder">Find Universities</a>
+        <a href="#featured">Top 9 Partners</a>
+        <a href="#compare">Compare Table</a>
+        <a href="#finder">All Universities</a>
         <a href="#eligibility">Eligibility Check</a>
-        <a href="#journey">How It Works</a>
-        <a href="#faq">FAQ</a>
         <a href="#counseling">Free Counseling</a>
       </nav>
 
@@ -37,36 +38,41 @@
   <main id="top">
     <!-- Hero -->
     <section class="hero">
+      <div class="hero-3d-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-content">
-          <span class="eyebrow">Sahil Rana &middot; India &rarr; UK Admissions</span>
+          <div class="hero-brand-pill">
+            <img src="assets/sr-logo.jpg" alt="" class="hero-pill-logo">
+            <span>Sahil Rana &middot; India &rarr; UK Admissions</span>
+          </div>
           <h1>Find the right UK university, without the confusion.</h1>
           <p class="hero-sub">
-            Compare top UK universities—featuring <strong>UWL</strong>, <strong>Leicester</strong>, <strong>ARU</strong>, and <strong>HSU</strong>—by budget, intake, study level, and subject. Built specifically for Indian students.
+            Compare exact fees, scholarships, CAS &amp; initial deposits, gap acceptance, MOI/English waivers, and interview types across our <strong>9 core UK partner institutions</strong>—built for Indian students.
           </p>
           <div class="hero-cta">
-            <a href="#featured" class="btn btn-primary">Explore Top Picks</a>
-            <a href="#counseling" class="btn btn-ghost">Book Free Guidance</a>
+            <a href="#featured" class="btn btn-primary btn-glow">Explore 9 Partner Picks</a>
+            <a href="#compare" class="btn btn-ghost">Compare Side by Side</a>
           </div>
           <div class="hero-stats">
             <div>
-              <strong>4 Core</strong>
-              <span>Specialist UK Partners</span>
+              <strong>9 Partners</strong>
+              <span>Full Counselor Key Points</span>
             </div>
             <div>
-              <strong>16+</strong>
-              <span>UK Universities Listed</span>
+              <strong>&pound;12.5k+</strong>
+              <span>Net Fees After Scholarship*</span>
             </div>
             <div>
-              <strong>3 Intakes</strong>
-              <span>Jan &middot; May &middot; Sept</span>
+              <strong>Up to 10 Yrs</strong>
+              <span>Gap Accepted Options</span>
             </div>
           </div>
         </div>
 
-        <aside class="hero-card" aria-label="Quick university match">
+        <aside class="hero-card tilt-card" aria-label="Quick university match">
           <h2>Quick University Match</h2>
-          <p class="card-muted">Jump straight to universities that fit your plan.</p>
+          <p class="card-muted">Filter instantly by level, subject, and budget.</p>
           <form id="quickMatchForm" class="quick-form">
             <label>
               Study Level
@@ -102,19 +108,50 @@
       </div>
     </section>
 
-    <!-- Featured Specialist Universities -->
+    <!-- Featured 9 Specialist Partner Universities -->
     <section id="featured" class="section featured-section">
       <div class="container">
         <div class="section-head">
           <div>
             <span class="section-kicker">Sahil Rana&rsquo;s Specialist Focus</span>
-            <h2>Top UK Partner Universities</h2>
+            <h2>9 Core UK Partner Universities</h2>
             <p class="section-desc">
-              Hand-picked UK universities we know inside out—strong student support, clear admissions guidance, and great opportunities for Indian applicants.
+              Click <strong>Full Key Points</strong> on any card to view exact interview type, gap limit, MOI/waiver rules, initial &amp; CAS deposits, IELTS/PTE scores, and course start dates.
             </p>
           </div>
         </div>
         <div class="featured-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- Side-by-Side Comparison Table -->
+    <section id="compare" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">At a Glance</span>
+            <h2>Compare All 9 Partners Side by Side</h2>
+            <p class="section-desc">Scroll horizontally on mobile. Click any university name to open its full key points sheet.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="compare-table" id="compareTable">
+            <thead>
+              <tr>
+                <th>University</th>
+                <th>Campus(es)</th>
+                <th>Fees</th>
+                <th>Scholarship</th>
+                <th>Initial Deposit</th>
+                <th>CAS Deposit</th>
+                <th>Gap Accepted</th>
+                <th>Interview Type</th>
+                <th>Next Start Date</th>
+              </tr>
+            </thead>
+            <tbody id="compareBody"></tbody>
+          </table>
+        </div>
       </div>
     </section>
 
@@ -124,17 +161,17 @@
         <div class="section-head">
           <div>
             <span class="section-kicker">Interactive Directory</span>
-            <h2>Explore UK Universities</h2>
+            <h2>Explore All UK Universities</h2>
             <p class="section-desc">
-              Filter by course area, intake, tuition band, or IELTS options. Click <strong>+ Shortlist</strong> to save universities and send them for free application guidance.
+              Filter by course area, intake, tuition band, MOI acceptance, or initial deposit. Click <strong>+ Shortlist</strong> to save universities for free counseling.
             </p>
           </div>
-          <p class="result-count" id="resultCount">Showing 16 universities</p>
+          <p class="result-count" id="resultCount">Showing 17 universities</p>
         </div>
 
         <div class="filter-bar">
           <div class="search-wrap">
-            <input type="search" id="searchInput" placeholder="Search by university, city, or course (e.g., Data Science, London, MBA)..." aria-label="Search UK universities">
+            <input type="search" id="searchInput" placeholder="Search university, city, course, or campus (e.g., RCL, Leicester, Hendon, UCB)..." aria-label="Search UK universities">
           </div>
           <select id="levelFilter" aria-label="Filter by study level">
             <option value="all">All Levels</option>
@@ -151,9 +188,11 @@
           </select>
           <select id="intakeFilter" aria-label="Filter by intake">
             <option value="all">All Intakes</option>
-            <option value="September">September Intake</option>
-            <option value="January">January Intake</option>
-            <option value="May">May Intake</option>
+            <option value="January">January</option>
+            <option value="February">February</option>
+            <option value="April">April</option>
+            <option value="May">May</option>
+            <option value="September">September</option>
           </select>
           <select id="budgetFilter" aria-label="Filter by budget">
             <option value="all">Any Tuition</option>
@@ -167,24 +206,32 @@
         <div class="checkbox-row">
           <label class="checkbox-pill pill-featured">
             <input type="checkbox" id="featuredOnly">
-            <span>&#9733; Sahil Rana&rsquo;s Picks</span>
+            <span>&#9733; Sahil Rana&rsquo;s 9 Partners</span>
           </label>
           <label class="checkbox-pill">
-            <input type="checkbox" id="russellOnly">
-            <span>Russell Group Only</span>
+            <input type="checkbox" id="moiOnly">
+            <span>MOI Accepted</span>
+          </label>
+          <label class="checkbox-pill">
+            <input type="checkbox" id="noInitialOnly">
+            <span>No Initial Deposit</span>
           </label>
           <label class="checkbox-pill">
             <input type="checkbox" id="waiverOnly">
             <span>IELTS Waiver Options*</span>
           </label>
-          <span class="fx-note">*Tuition &amp; INR figures (~&#8377;106/GBP) and waiver rules are indicative; verify exact course offers during counseling.</span>
+          <label class="checkbox-pill">
+            <input type="checkbox" id="russellOnly">
+            <span>Russell Group Only</span>
+          </label>
+          <span class="fx-note">*INR (~&#8377;106/GBP), fees, waivers &amp; dates are indicative; confirm exact offer terms during counseling.</span>
         </div>
 
         <div class="uni-grid" id="uniGrid" aria-live="polite"></div>
 
         <div class="empty-state hidden" id="emptyState">
           <h3>No universities match your current filters.</h3>
-          <p>Try widening your budget range, changing the intake, or clearing the search box.</p>
+          <p>Try widening your budget range, changing the intake, or clearing a toggle filter.</p>
           <button type="button" class="btn btn-primary" id="emptyResetBtn">Show All Universities</button>
         </div>
       </div>
@@ -196,39 +243,41 @@
         <div class="section-head">
           <div>
             <span class="section-kicker">Instant Check</span>
-            <h2>Quick UK Eligibility Checker</h2>
-            <p class="section-desc">Enter your academic score and English level to see which tier of UK universities typically matches your profile.</p>
+            <h2>Partner Eligibility Checker</h2>
+            <p class="section-desc">Check which of our <strong>9 core UK partner institutions</strong> typically match your score, study gap, and board.</p>
           </div>
         </div>
 
         <div class="eligibility-box">
           <form id="eligibilityForm" class="elig-form">
             <label>
-              Highest Completed Qualification
+              Applying For
               <select id="eligQual">
-                <option value="12th">Class 12th (CBSE / HBSE / State Board / ISC)</option>
-                <option value="bachelor">Bachelor's Degree (3 or 4 Years)</option>
-                <option value="diploma">Polytechnic / Diploma</option>
+                <option value="PG">Postgraduate (Master's)</option>
+                <option value="UG">Undergraduate (Bachelor's)</option>
               </select>
             </label>
             <label>
               Academic Score (%)
-              <input type="number" id="eligPercent" min="35" max="100" step="1" placeholder="e.g., 68" required>
+              <input type="number" id="eligPercent" min="35" max="100" step="1" placeholder="e.g., 60" required>
             </label>
             <label>
-              IELTS Score (or expected)
-              <select id="eligIelts">
-                <option value="7.0">7.0+ Overall</option>
-                <option value="6.5" selected>6.5 Overall</option>
-                <option value="6.0">6.0 Overall</option>
-                <option value="none">No IELTS yet (12th English / Planning)</option>
+              Study Gap (Years)
+              <input type="number" id="eligGap" min="0" max="15" step="1" value="0" required>
+            </label>
+            <label>
+              12th Board / English Waiver
+              <select id="eligBoard">
+                <option value="cbse">CBSE / CISCE (ICSE)</option>
+                <option value="other_state">Other State Board (Not HR/PB)</option>
+                <option value="hr_pb">Haryana / Punjab Board (HR / PB)</option>
               </select>
             </label>
-            <button type="submit" class="btn btn-primary">Check My Match</button>
+            <button type="submit" class="btn btn-primary">Check Matches</button>
           </form>
 
           <div class="elig-result" id="eligResult" aria-live="polite">
-            <p class="elig-placeholder">Fill in your details and click <strong>Check My Match</strong> for instant guidance.</p>
+            <p class="elig-placeholder">Enter your percentage, gap years, and board, then click <strong>Check Matches</strong> to see matching partners immediately.</p>
           </div>
         </div>
       </div>
@@ -249,12 +298,12 @@
           <article class="step-card">
             <span class="step-num">01</span>
             <h3>Profile Review</h3>
-            <p>We review your marksheets, academic gap (if any), English score, career goal, and total budget.</p>
+            <p>We review your marksheets, academic gap, board/MOI eligibility, English score, and budget.</p>
           </article>
           <article class="step-card">
             <span class="step-num">02</span>
             <h3>University Shortlist</h3>
-            <p>Pick 3–5 safe, target, and ambitious UK universities tailored to your preferred city and intake.</p>
+            <p>Pick 3–5 matching UK universities across campuses like London, Leicester, Cambridge, Cardiff &amp; Birmingham.</p>
           </article>
           <article class="step-card">
             <span class="step-num">03</span>
@@ -263,8 +312,8 @@
           </article>
           <article class="step-card">
             <span class="step-num">04</span>
-            <h3>Offer Letter &amp; CAS</h3>
-            <p>Compare conditional or unconditional offers, prepare financial documents, and secure your CAS.</p>
+            <h3>Interview &amp; CAS Deposit</h3>
+            <p>Prepare for CAS Shield / manual / AI credibility interviews, secure your scholarship, and pay the CAS deposit.</p>
           </article>
           <article class="step-card">
             <span class="step-num">05</span>
@@ -287,20 +336,20 @@
 
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary>Which UK intake is best for Indian students?</summary>
-            <p><strong>September</strong> is the main intake with the widest choice of courses and scholarships. <strong>January</strong> is great for many popular Master's and selected UG programs. <strong>May</strong> has limited programs, mostly at modern universities.</p>
+            <summary>Which partner universities accept longer study gaps?</summary>
+            <p>For PG, <strong>Leicester, ARU, UWL, UWS</strong>, and <strong>Middlesex</strong> offer up to <strong>10 years</strong> (subject to conditions/waiver), and <strong>UCB</strong> accepts up to 10 years with IELTS/PTE (otherwise 5 years). <strong>RCL</strong> accepts up to 7 years (2020 onwards), while <strong>HSU</strong> and <strong>Cardiff Met</strong> accept up to 5 years (2022 onwards).</p>
           </details>
           <details class="faq-item">
-            <summary>Can I apply to UK universities without IELTS?</summary>
-            <p>Yes—several UK universities offer IELTS waivers based on Class 12th English marks (typically 70%+ in CBSE/ISC or select state boards) or an internal online English assessment. Exact rules vary by course and university.</p>
+            <summary>What about English waivers for Haryana &amp; Punjab boards?</summary>
+            <p>Most universities restrict direct 12th English waivers for HR/PB boards—for example, <strong>Middlesex, HSU, Cardiff Met</strong>, and <strong>UCB</strong> exclude HR &amp; PB for waivers, and <strong>RCL</strong> excludes P/H/UP/UK/RAJ. However, <strong>ARU</strong> offers an internal EA Test, and <strong>IELTS/PTE</strong> or eligible <strong>MOI</strong> routes are also available depending on the university.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Which options require no initial deposit?</summary>
+            <p><strong>Regent College London (RCL)</strong> and <strong>University of the West of Scotland (UWS)</strong> list <strong>no initial deposit</strong> (CAS deposit still applies before CAS issuance). <strong>UWL</strong> has a low &pound;250 refundable initial deposit, and <strong>Middlesex / UCB</strong> are &pound;1,000 refundable.</p>
           </details>
           <details class="faq-item">
             <summary>What documents are needed to apply from India?</summary>
-            <p>Usually: Passport copy, 10th &amp; 12th marksheets, Bachelor's degree &amp; transcripts (for PG), updated CV, Statement of Purpose (SOP), 1–2 Letters of Recommendation (LORs), and English test scorecard (if applicable).</p>
-          </details>
-          <details class="faq-item">
-            <summary>What is the approximate living cost for a UK student visa?</summary>
-            <p>For UK Student Visa financial proof, students generally need to show tuition balance plus 9 months of living funds—higher for London than for cities outside London. Confirm the latest UKVI thresholds before applying.</p>
+            <p>Usually: Passport copy, 10th &amp; 12th marksheets, Bachelor's degree &amp; transcripts (for PG), updated CV, Statement of Purpose (SOP), 1–2 Letters of Recommendation (LORs), MOI letter (if applicable), and IELTS/PTE scorecard.</p>
           </details>
         </div>
       </div>
@@ -313,7 +362,7 @@
           <span class="section-kicker">Free 1-on-1 Support</span>
           <h2>Get Personalized UK Admission Guidance</h2>
           <p>
-            Share your profile and shortlisted universities. We will get back to you with tailored course options, scholarship eligibility, and document guidance.
+            Share your profile and shortlisted universities. We will guide you on exact scholarships, credibility interview prep, waiver rules, and visa documentation.
           </p>
 
           <div class="contact-card">
@@ -346,9 +395,9 @@
             <label>
               Preferred Intake
               <select id="stuIntake">
+                <option value="February / April / May 2027">Feb / April / May 2027</option>
                 <option value="September 2027">September 2027</option>
-                <option value="January 2027">January 2027</option>
-                <option value="May 2027">May 2027</option>
+                <option value="January 2028">January 2028</option>
                 <option value="Not Sure Yet">Not Sure Yet</option>
               </select>
             </label>
@@ -364,12 +413,12 @@
               </select>
             </label>
             <label>
-              IELTS Status
+              English Test Status
               <select id="stuIelts">
                 <option value="Not taken yet">Not taken yet</option>
-                <option value="Looking for waiver">Looking for IELTS waiver</option>
-                <option value="Score 6.0">Score 6.0</option>
-                <option value="Score 6.5+">Score 6.5+</option>
+                <option value="Looking for waiver / MOI">Looking for waiver / MOI</option>
+                <option value="IELTS 6.0 / PTE 59">IELTS 6.0 / PTE 59</option>
+                <option value="IELTS 6.5+ / PTE 61+">IELTS 6.5+ / PTE 61+</option>
               </select>
             </label>
           </div>
@@ -386,8 +435,11 @@
 
   <footer class="site-footer">
     <div class="container footer-row">
-      <p>&copy; <span id="currentYear"></span> Sahil Rana &mdash; UK Study Portal. Built for Indian students exploring UK higher education.</p>
-      <p class="footer-note">Fees, intakes, and entry criteria shown are indicative. Confirm official details with each university.</p>
+      <div class="footer-brand">
+        <img src="assets/sr-logo.jpg" alt="Sahil Rana Logo" class="footer-logo-img">
+        <p>&copy; <span id="currentYear"></span> Sahil Rana &mdash; UK Study Portal. Built for Indian students exploring UK higher education.</p>
+      </div>
+      <p class="footer-note">Fees, deposits, scholarships, start dates &amp; entry criteria are subject to university updates.</p>
     </div>
   </footer>
 

@@ -1,72 +1,430 @@
 const GBP_TO_INR = 106; // Approximate conversion rate for display
 
 const UNIVERSITIES = [
+  // --- Sahil Rana's 9 Core UK Partner Institutions ---
   {
-    id: "uwl",
-    code: "UWL",
+    id: "rcl",
+    code: "RCL",
     featured: true,
-    name: "University of West London",
-    city: "London (Ealing & Brentford)",
+    image: "assets/campus-london.jpg",
+    name: "Regent College London (RCL)",
+    city: "London",
     russell: false,
-    levels: ["UG", "PG", "Foundation"],
-    subjects: ["Business", "Engineering", "Health", "Law"],
-    intakes: ["September", "January", "May"],
-    tuitionGBP: 17250,
+    levels: ["UG", "PG"],
+    subjects: ["Business", "Engineering", "Health"],
+    intakes: ["January", "May", "September"],
+    tuitionGBP: 13500,
+    feesLabel: "£13,500 (after scholarship)",
+    scholarship: "£4,000 fixed",
+    initialDeposit: "No deposit",
+    noInitialDeposit: true,
+    casDeposit: "Full Fees",
+    gapAccepted: "7 years (2020 onwards 12th)",
+    maxGapPG: 7,
+    maxGapUG: 7,
+    minUG: 60,
+    minPG: 55,
+    interviewType: "One-to-one (2 chances)",
     ieltsWaiver: true,
-    entryNote: "Approx. UG £16,250–£17,285/yr, PG £17,250–£19,785/yr. Typically 55–60% in Indian degree / 60% in 12th; flexible English options.",
-    courses: ["MSc Digital Marketing", "MBA", "MSc Computer Science", "MSc Health & Social Care"],
-    highlight: "Career-focused West London university with strong industry links and easy access to central London."
+    moiAccepted: true,
+    hrPbWaiver: false,
+    startDate: "26 May 2027",
+    englishScore: "IELTS 6.0 / 5.5 | PTE 59 / 59",
+    entryNote: "UG 60%, PG 55%. Waiver: 60% in English (CBSE/CISCE), 70% other state boards (except PB/HR/UP/UK/RAJ). MOI accepted within 7-year gap (2020 onwards degree, affiliated university).",
+    courses: ["Business & Management", "Computing & IT", "Health & Social Care", "Accounting & Finance"],
+    highlight: "London campus with £4,000 fixed scholarship, no initial deposit, and flexible MOI acceptance.",
+    keyPoints: [
+      ["Interview Type", "One-to-one (2 chances)"],
+      ["Academic Percentage", "60% for UG, 55% for PG"],
+      ["English Waiver", "60% in English (CBSE, CISCE) & 70% in other state boards (except PB/HR/UP/UK/RAJ)"],
+      ["MOI Accepted", "Yes — within 7-year gap (2020 onwards degree) from affiliated university"],
+      ["Gap Accepted", "7 years (2020 onwards 12th)"],
+      ["Intakes", "Jan / Sept / May"],
+      ["Campus", "London"],
+      ["Fees (After Scholarship)", "£13,500"],
+      ["Scholarship", "£4,000 fixed"],
+      ["Initial Deposit", "No deposit"],
+      ["CAS Deposit", "Full Fees"],
+      ["IELTS / PTE", "IELTS: 6.0 / 5.5 | PTE: 59 / 59"],
+      ["Course Start Date", "26 May 2027"]
+    ]
   },
   {
     id: "leicester",
     code: "Leicester",
     featured: true,
+    image: "assets/campus-redbrick.jpg",
     name: "University of Leicester",
     city: "Leicester",
     russell: false,
-    levels: ["UG", "PG", "Foundation"],
+    levels: ["UG", "PG"],
     subjects: ["Business", "Engineering", "Health", "Law"],
-    intakes: ["September", "January"],
-    tuitionGBP: 22200,
-    ieltsWaiver: false,
-    entryNote: "Approx. UG £22,200–£26,550/yr, PG £21,400–£24,250/yr. Typically 60%+ in Indian Bachelor's / 75%+ in 12th; IELTS 6.5 typical.",
-    courses: ["MSc Data Analysis for Business Intelligence", "MSc Engineering", "MSc Finance", "LLM International Commercial Law"],
-    highlight: "Research-led UK university in a vibrant, student-friendly city with competitive living costs."
+    intakes: ["January", "April", "September"],
+    tuitionGBP: 18500,
+    feesLabel: "£18,500 (after scholarship)",
+    scholarship: "Included in net fees",
+    initialDeposit: "£3,000 (fully refundable)",
+    noInitialDeposit: false,
+    casDeposit: "£3,000",
+    gapAccepted: "10 yrs PG / 2 yrs UG",
+    maxGapPG: 10,
+    maxGapUG: 2,
+    minUG: 75,
+    minPG: 60,
+    interviewType: "AI (1 chance)",
+    ieltsWaiver: true,
+    moiAccepted: true,
+    hrPbWaiver: true, // Haryana allowed; Punjab excluded for UG
+    startDate: "26 April 2027",
+    englishScore: "UG: IELTS 6.0/5.5 (PTE 59/59) | PG: IELTS 6.5/6.0 (PTE 61/59)",
+    entryNote: "UG 75%, PG 60%. Waiver: Min 70% in English (CBSE/CISCE & all state boards, except Punjab for UG). MOI accepted from only 6–7 Indian universities.",
+    courses: ["MSc Data Analysis", "MSc Engineering", "MSc Finance", "LLM International Commercial Law"],
+    highlight: "Low £3,000 refundable initial/CAS deposit and up to 10-year PG gap acceptance.",
+    keyPoints: [
+      ["Interview Type", "AI — 1 chance"],
+      ["Academic Percentage", "75% for UG, 60% for PG"],
+      ["English Waiver", "Min 70% in English (CBSE/CISCE & all state boards — except Punjab for UG)"],
+      ["MOI Accepted", "Yes — only 6–7 Indian universities"],
+      ["Gap Accepted", "10 years for PG, 2 years for UG"],
+      ["Intakes", "Jan / April / Sept"],
+      ["Campus", "Leicester"],
+      ["Fees (After Scholarship)", "£18,500"],
+      ["Initial Deposit", "£3,000 (fully refundable)"],
+      ["CAS Deposit", "£3,000"],
+      ["IELTS / PTE", "UG: 6.0/5.5 (PTE 59/59) | PG: 6.5/6.0 (PTE 61/59)"],
+      ["Course Start Date", "26 April 2027"]
+    ]
+  },
+  {
+    id: "middlesex",
+    code: "Middlesex",
+    featured: true,
+    image: "assets/campus-city.jpg",
+    name: "Middlesex University",
+    city: "Hendon (London)",
+    russell: false,
+    levels: ["UG", "PG"],
+    subjects: ["Business", "Engineering", "Health", "Law"],
+    intakes: ["January", "May", "September"],
+    tuitionGBP: 17250,
+    feesLabel: "£17,250 (MBA: £18,500)",
+    scholarship: "£2,500",
+    initialDeposit: "£1,000 (refundable)",
+    noInitialDeposit: false,
+    casDeposit: "50% of total fees",
+    gapAccepted: "2 yrs UG / up to 10 yrs PG (waiver)",
+    maxGapPG: 10,
+    maxGapUG: 2,
+    minUG: 50,
+    minPG: 55,
+    interviewType: "Manual (2–3 chances)",
+    ieltsWaiver: true,
+    moiAccepted: false,
+    hrPbWaiver: false,
+    startDate: "26 April 2027",
+    englishScore: "IELTS 6.5 / 6.0 | PTE 59 / 59",
+    entryNote: "UG 50%, PG 55%. Waiver: 65% in English (except HR & PB). Gap: 2 years UG, up to 10 years PG on waiver.",
+    courses: ["MBA", "MSc Business Management", "MSc Data Science & IT", "LLB / LLM"],
+    highlight: "London Hendon campus with 50% UG / 55% PG entry and 2–3 manual interview chances.",
+    keyPoints: [
+      ["Interview Type", "Manual (2–3 chances)"],
+      ["Academic Percentage", "50% for UG, 55% for PG"],
+      ["English Waiver", "65% in English (except HR & PB)"],
+      ["Gap Accepted", "UG: 2 years | PG: up to 10 years on waiver"],
+      ["Intakes", "Jan / Sept / May"],
+      ["Campus", "Hendon (London)"],
+      ["Fees", "£17,250 (MBA: £18,500)"],
+      ["Scholarship", "£2,500"],
+      ["Full Fee Discount", "—"],
+      ["Initial Deposit", "£1,000 (refundable)"],
+      ["CAS Deposit", "50% of total fees"],
+      ["IELTS / PTE", "IELTS: 6.5 / 6.0 | PTE: 59 / 59"],
+      ["Course Start Date", "26 April 2027"]
+    ]
   },
   {
     id: "aru",
     code: "ARU",
     featured: true,
+    image: "assets/campus-historic.jpg",
     name: "Anglia Ruskin University (ARU)",
-    city: "Cambridge, Chelmsford & London",
+    city: "London, Chelmsford, Peterborough, Cambridge & Writtle",
     russell: false,
-    levels: ["UG", "PG", "Foundation"],
+    levels: ["UG", "PG"],
     subjects: ["Business", "Engineering", "Health", "Law"],
-    intakes: ["September", "January", "May"],
-    tuitionGBP: 17500,
+    intakes: ["January", "May", "September"],
+    tuitionGBP: 15500,
+    feesLabel: "£15,500 (after scholarship)",
+    scholarship: "£2,000 – £4,000",
+    initialDeposit: "—",
+    noInitialDeposit: false,
+    casDeposit: "£4,000",
+    gapAccepted: "10 years (2017 onwards)",
+    maxGapPG: 10,
+    maxGapUG: 10,
+    minUG: 65,
+    minPG: 50,
+    interviewType: "CAS Shield (EA manual)",
     ieltsWaiver: true,
-    entryNote: "Approx. from £17,500/yr UG and £17,500–£21,200/yr PG. Accessible entry criteria with scholarships & waiver pathways.",
+    moiAccepted: false,
+    hrPbWaiver: true,
+    startDate: "4 May 2027",
+    englishScore: "IELTS 6.5 / 5.5 | PTE 61 / 59",
+    entryNote: "PG 50%, UG 65% (within 2 years). Waiver: 65% English (CBSE/ICSE); State Board takes EA Test.",
     courses: ["MSc International Business", "MBA", "MSc Computer Science", "MSc Public Health"],
-    highlight: "Multiple UK campus options including Cambridge and London, with 3 intakes and practical courses."
+    highlight: "5 UK campuses, up to £4,000 scholarship (min 55%), 10-year gap, and £1,000 full-fee discount.",
+    keyPoints: [
+      ["Interview Type", "CAS Shield (EA manual)"],
+      ["Academic Percentage", "50% for PG, 65% for UG within 2 years"],
+      ["English Waiver", "65% in English for CBSE/ICSE (State Board: EA Test)"],
+      ["Gap Accepted", "10 years (2017 onwards)"],
+      ["Intakes", "Jan / May / Sept"],
+      ["Campuses", "London / Chelmsford / Peterborough / Cambridge / Writtle"],
+      ["Fees (After Scholarship)", "£15,500"],
+      ["Scholarship", "£2,000 – £4,000 (min 55% for £4,000)"],
+      ["Full Fee Discount", "£1,000 discount"],
+      ["CAS Deposit", "£4,000"],
+      ["IELTS / PTE", "IELTS: 6.5 / 5.5 | PTE: 61 / 59"],
+      ["Course Start Date", "4 May 2027"]
+    ]
   },
   {
     id: "hsu",
     code: "HSU",
     featured: true,
+    image: "assets/campus-health.jpg",
     name: "Health Sciences University (HSU)",
-    city: "Bournemouth & Central London",
+    city: "London & Bournemouth",
     russell: false,
-    levels: ["UG", "PG", "Foundation"],
+    levels: ["UG", "PG"],
     subjects: ["Health", "Business"],
-    intakes: ["September", "January"],
-    tuitionGBP: 16500,
+    intakes: ["January", "May", "September"],
+    tuitionGBP: 12500,
+    feesLabel: "£12,500 (after interview)",
+    scholarship: "£2,500 (automatic)",
+    initialDeposit: "—",
+    noInitialDeposit: false,
+    casDeposit: "£7,500",
+    gapAccepted: "5 years (2022 onwards)",
+    maxGapPG: 5,
+    maxGapUG: 5,
+    minUG: 55,
+    minPG: 55,
+    interviewType: "CAS Shield",
     ieltsWaiver: true,
-    entryNote: "Approx. UG £14,000–£17,500/yr, PG £15,000–£18,500/yr. Formerly AECC University College; installment options available.",
-    courses: ["MSc Healthcare Management", "MSc Physiotherapy", "MSc Sport & Exercise Psychology", "BSc Radiography / Health Sciences"],
-    highlight: "Specialist UK health sciences university with dedicated clinical facilities in Bournemouth and Central London."
+    moiAccepted: true,
+    hrPbWaiver: false,
+    startDate: "—",
+    englishScore: "IELTS 6.0 / 5.5 | PTE 59 / 59",
+    entryNote: "PG 55%. Waiver: 70% English CBSE/ICSE (not HR/PB). MOI accepted within 5 years (except HR & PB).",
+    courses: ["MSc Healthcare Management", "MSc Physiotherapy", "MSc Sport & Exercise Psychology", "Health Sciences"],
+    highlight: "Lowest listed net fee (£12,500), £2,500 automatic scholarship, plus £500 early bird discount.",
+    keyPoints: [
+      ["Interview Type", "CAS Shield"],
+      ["Academic Percentage", "55% for PG"],
+      ["English Waiver", "70% in English for CBSE/ICSE (not for HR & PB)"],
+      ["MOI Accepted", "Yes — within 5 years (except HR & PB)"],
+      ["Gap Accepted", "5 years (2022 onwards)"],
+      ["Intakes", "Jan / May / Sept"],
+      ["Campuses", "London / Bournemouth"],
+      ["Fees (After Interview)", "£12,500"],
+      ["Scholarship", "£2,500 (Automatic)"],
+      ["Early Bird Discount", "£500"],
+      ["CAS Deposit", "£7,500"],
+      ["IELTS / PTE", "IELTS: 6.0 / 5.5 | PTE: 59 / 59"],
+      ["Course Start Date", "—"]
+    ]
   },
   {
+    id: "uwl",
+    code: "UWL",
+    featured: true,
+    image: "assets/campus-london.jpg",
+    name: "University of West London (UWL)",
+    city: "West London",
+    russell: false,
+    levels: ["UG", "PG"],
+    subjects: ["Business", "Engineering", "Health", "Law"],
+    intakes: ["February", "May", "September"],
+    tuitionGBP: 13750,
+    feesLabel: "£13,750 (after scholarship)",
+    scholarship: "£3,500",
+    initialDeposit: "£250 (refundable)",
+    noInitialDeposit: false,
+    casDeposit: "£10,000",
+    gapAccepted: "2 yrs UG / up to 10 yrs PG (waiver)",
+    maxGapPG: 10,
+    maxGapUG: 2,
+    minUG: 65,
+    minPG: 55,
+    interviewType: "Manual (2–3 chances)",
+    ieltsWaiver: true,
+    moiAccepted: false,
+    hrPbWaiver: true,
+    startDate: "19 April 2027",
+    englishScore: "PG: IELTS 6.5/5.5, PTE 58/51, Duolingo 120/100 | UG: IELTS 6.5/5.5, PTE 51/51",
+    entryNote: "UG 65%, PG 55%. Waiver: 75% English CBSE/ICSE (PG only). Full-fee payment gets 5% discount.",
+    courses: ["MBA", "MSc Digital Marketing", "MSc Computer Science", "MSc Health & Social Care"],
+    highlight: "West London campus, £250 refundable initial deposit, £3,500 scholarship & Duolingo accepted for PG.",
+    keyPoints: [
+      ["Interview Type", "Manual (2–3 chances)"],
+      ["Academic Percentage", "65% for UG, 55% for PG"],
+      ["English Waiver", "75% in English CBSE/ICSE (PG only)"],
+      ["Gap Accepted", "UG: 2 years | PG: up to 10 years on waiver"],
+      ["Intakes", "Feb / Sept / May"],
+      ["Campus", "West London"],
+      ["Fees (After Scholarship)", "£13,750"],
+      ["Scholarship", "£3,500"],
+      ["Full Fee Discount", "5% discount"],
+      ["Initial Deposit", "£250 (refundable)"],
+      ["CAS Deposit", "£10,000"],
+      ["IELTS / PTE / Duolingo", "PG: IELTS 6.5/5.5, PTE 58/51, Duolingo 120/100 | UG: IELTS 6.5/5.5, PTE 51/51"],
+      ["Course Start Date", "19 April 2027"]
+    ]
+  },
+  {
+    id: "cardiff-met",
+    code: "Cardiff Met",
+    featured: true,
+    image: "assets/campus-city.jpg",
+    name: "Cardiff Metropolitan University",
+    city: "Cardiff",
+    russell: false,
+    levels: ["UG", "PG"],
+    subjects: ["Business", "Engineering", "Health"],
+    intakes: ["January", "May", "September"],
+    tuitionGBP: 14100,
+    feesLabel: "£14,100 PG (after interview)",
+    scholarship: "£2,500",
+    initialDeposit: "—",
+    noInitialDeposit: false,
+    casDeposit: "50% of net fees",
+    gapAccepted: "5 years (2022 onwards)",
+    maxGapPG: 5,
+    maxGapUG: 3,
+    minUG: 70,
+    minPG: 55,
+    interviewType: "Manual (2 chances)",
+    ieltsWaiver: true,
+    moiAccepted: false,
+    hrPbWaiver: false,
+    startDate: "—",
+    englishScore: "IELTS 6.0 / 5.5 | PTE 59 / 59",
+    entryNote: "PG 55%, UG 70% within 3 years. Waiver: 60% English CBSE/ICSE (except HR & PB).",
+    courses: ["MBA", "MSc Data Science", "MSc Project Management", "MSc Food Science & Technology"],
+    highlight: "Affordable Cardiff city living, £2,500 scholarship, and £1,000 full-fee discount.",
+    keyPoints: [
+      ["Interview Type", "Manual (2 chances)"],
+      ["Academic Percentage", "55% for PG, 70% for UG within 3 years"],
+      ["English Waiver", "60% in English CBSE/ICSE (except HR & PB)"],
+      ["Gap Accepted", "5 years (2022 onwards)"],
+      ["Intakes", "Jan / May / Sept"],
+      ["Campus", "Cardiff"],
+      ["PG Fees (After Interview)", "£14,100"],
+      ["Scholarship", "£2,500"],
+      ["Full Fee Discount", "£1,000 discount"],
+      ["CAS Deposit", "50% of net fees"],
+      ["IELTS / PTE", "IELTS: 6.0 / 5.5 | PTE: 59 / 59"]
+    ]
+  },
+  {
+    id: "uws",
+    code: "UWS",
+    featured: true,
+    image: "assets/campus-historic.jpg",
+    name: "University of the West of Scotland (UWS)",
+    city: "London & Scotland",
+    russell: false,
+    levels: ["UG", "PG"],
+    subjects: ["Business", "Engineering", "Health"],
+    intakes: ["January", "May", "September"],
+    tuitionGBP: 16275,
+    feesLabel: "£16,275 (Lab: £18,900)",
+    scholarship: "£2,000 – £4,000",
+    initialDeposit: "No initial deposit",
+    noInitialDeposit: true,
+    casDeposit: "£9,750",
+    gapAccepted: "2 yrs UG / up to 10 yrs PG (waiver)",
+    maxGapPG: 10,
+    maxGapUG: 2,
+    minUG: 60,
+    minPG: 55,
+    interviewType: "Manual Google Meet (2nd chance if close)",
+    ieltsWaiver: true,
+    moiAccepted: false,
+    hrPbWaiver: true,
+    startDate: "—",
+    englishScore: "UG & PG: IELTS 6.0 / 5.5 | PTE 59 / 59",
+    entryNote: "UG 60%, PG 55%. Waiver: 70% English CBSE/ICSE. No initial deposit required.",
+    courses: ["MSc Information Technology", "MSc Project Management", "MBA", "MSc Cyber Security"],
+    highlight: "No initial deposit, London & Scotland campuses, and up to £4,000 scholarship.",
+    keyPoints: [
+      ["Interview Type", "Manual Google Meet (2nd chance offered if missing by a slight margin)"],
+      ["Academic Percentage", "60% for UG, 55% for PG"],
+      ["English Waiver", "70% in English CBSE/ICSE"],
+      ["Gap Accepted", "UG: 2 years | PG: up to 10 years on waiver"],
+      ["Intakes", "Jan / Sept / May"],
+      ["Campuses", "London & Scotland"],
+      ["Fees", "£16,275 (Lab course: £18,900)"],
+      ["Scholarship", "£2,000 – £4,000"],
+      ["Initial Deposit", "No initial deposit"],
+      ["CAS Deposit", "£9,750"],
+      ["IELTS / PTE", "UG & PG: IELTS 6.0 / 5.5 | PTE 59 / 59"],
+      ["Course Start Date", "—"]
+    ]
+  },
+  {
+    id: "ucb",
+    code: "UCB",
+    featured: true,
+    image: "assets/campus-redbrick.jpg",
+    name: "University College Birmingham (UCB)",
+    city: "Birmingham",
+    russell: false,
+    levels: ["UG", "PG"],
+    subjects: ["Business", "Health", "Engineering"],
+    intakes: ["February", "September"],
+    tuitionGBP: 14000,
+    feesLabel: "£14,000 PG (after scholarship)",
+    scholarship: "£3,500",
+    initialDeposit: "£1,000 (refundable)",
+    noInitialDeposit: false,
+    casDeposit: "70% of net fees",
+    gapAccepted: "5 yrs (10 yrs with IELTS/PTE)",
+    maxGapPG: 10,
+    maxGapUG: 5,
+    minUG: 55,
+    minPG: 55,
+    interviewType: "Manual Google Meet (1 chance*)",
+    ieltsWaiver: true,
+    moiAccepted: false,
+    hrPbWaiver: false,
+    startDate: "18 Feb 2027",
+    englishScore: "IELTS 6.0 / 5.5 | PTE 59 / 59",
+    entryNote: "55% in UG. Waiver: 65% English CBSE/ICSE (except HR & PB). Gap: 5 years (2022 onwards), or 10 years with IELTS 6.0/5.5 / PTE 59/59.",
+    courses: ["MSc Business & Management", "MSc Finance & Accounting", "MSc Hospitality & Tourism", "MSc Health & Social Care"],
+    highlight: "Birmingham city campus with £3,500 scholarship and 10-year gap option with IELTS/PTE.",
+    keyPoints: [
+      ["Interview Type", "Manual Google Meet — 1 chance (2nd possible if missing by slight margin)"],
+      ["Academic Percentage", "55% in UG"],
+      ["English Waiver", "65% in English CBSE/ICSE (except HR & PB)"],
+      ["Gap Accepted", "5 years (2022 onwards); 10 years with IELTS 6.0/5.5 or PTE 59/59"],
+      ["Intakes", "Feb / Sept"],
+      ["Campus", "Birmingham"],
+      ["PG Fees (After Scholarship)", "£14,000"],
+      ["Scholarship", "£3,500"],
+      ["Initial Deposit", "£1,000 (refundable)"],
+      ["CAS Deposit", "70% of net fees"],
+      ["IELTS / PTE", "IELTS: 6.0 / 5.5 | PTE: 59 / 59"],
+      ["Course Start Date", "18 Feb 2027"]
+    ]
+  },
+
+  // --- Additional UK Universities ---
+  {
     id: "hertfordshire",
+    featured: false,
+    image: "assets/campus-city.jpg",
     name: "University of Hertfordshire",
     city: "Hatfield (Near London)",
     russell: false,
@@ -74,13 +432,18 @@ const UNIVERSITIES = [
     subjects: ["Business", "Engineering", "Health"],
     intakes: ["September", "January", "May"],
     tuitionGBP: 15900,
+    feesLabel: "~£15,900/yr",
     ieltsWaiver: true,
+    moiAccepted: false,
+    noInitialDeposit: false,
     entryNote: "55–60% in Indian Bachelor's / 60% in 12th; IELTS 6.0–6.5 or waiver options.",
     courses: ["MSc Data Science & Analytics", "MSc International Business", "BEng Mechanical Engineering", "MSc Cyber Security"],
-    highlight: "Very popular with Indian students for affordability and 25-minute train link to London."
+    highlight: "Popular for affordability and 25-minute train link to London."
   },
   {
     id: "coventry",
+    featured: false,
+    image: "assets/campus-london.jpg",
     name: "Coventry University",
     city: "Coventry & London",
     russell: false,
@@ -88,13 +451,18 @@ const UNIVERSITIES = [
     subjects: ["Business", "Engineering", "Health", "Law"],
     intakes: ["September", "January", "May"],
     tuitionGBP: 18600,
+    feesLabel: "~£18,600/yr",
     ieltsWaiver: true,
-    entryNote: "60%+ in Bachelor's / 60–65% in 12th; strong career-focused programs & waiver pathways.",
+    moiAccepted: false,
+    noInitialDeposit: false,
+    entryNote: "60%+ in Bachelor's / 60–65% in 12th; career-focused programs & waiver pathways.",
     courses: ["MBA Global Business", "MSc Engineering Project Management", "MSc Computer Science", "MSc Public Health"],
-    highlight: "Hands-on teaching, multiple intakes per year, and a dedicated London campus option."
+    highlight: "Hands-on teaching, multiple intakes, and a London campus option."
   },
   {
     id: "greenwich",
+    featured: false,
+    image: "assets/campus-historic.jpg",
     name: "University of Greenwich",
     city: "London",
     russell: false,
@@ -102,13 +470,18 @@ const UNIVERSITIES = [
     subjects: ["Business", "Engineering", "Health", "Law"],
     intakes: ["September", "January"],
     tuitionGBP: 17500,
+    feesLabel: "~£17,500/yr",
     ieltsWaiver: true,
-    entryNote: "55–60% in Bachelor's (varies by program); IELTS waiver possible with 70%+ in Class 12 English.",
+    moiAccepted: false,
+    noInitialDeposit: false,
+    entryNote: "55–60% in Bachelor's; IELTS waiver possible with 70%+ in Class 12 English.",
     courses: ["MSc Data Science", "MSc Construction Project Management", "MA International Business", "BSc Computer Science"],
-    highlight: "Iconic London campus with competitive tuition fees compared to central London universities."
+    highlight: "Iconic London campus with competitive tuition fees."
   },
   {
     id: "birmingham",
+    featured: false,
+    image: "assets/campus-redbrick.jpg",
     name: "University of Birmingham",
     city: "Birmingham",
     russell: true,
@@ -116,13 +489,18 @@ const UNIVERSITIES = [
     subjects: ["Business", "Engineering", "Health", "Law"],
     intakes: ["September"],
     tuitionGBP: 26500,
+    feesLabel: "~£26,500/yr",
     ieltsWaiver: false,
+    moiAccepted: false,
+    noInitialDeposit: false,
     entryNote: "60–75%+ in recognized Indian degree / 80%+ in 12th; IELTS 6.5–7.0 typically required.",
-    courses: ["MSc Computer Science", "MSc International Business", "MSc Electrical & Electronic Engineering", "LLM International Law"],
-    highlight: "Top-tier Russell Group university with strong global reputation and graduate employability."
+    courses: ["MSc Computer Science", "MSc International Business", "MSc Electrical Engineering", "LLM International Law"],
+    highlight: "Top-tier Russell Group university with strong global reputation."
   },
   {
     id: "leeds",
+    featured: false,
+    image: "assets/campus-redbrick.jpg",
     name: "University of Leeds",
     city: "Leeds",
     russell: true,
@@ -130,13 +508,18 @@ const UNIVERSITIES = [
     subjects: ["Business", "Engineering", "Health", "Law"],
     intakes: ["September"],
     tuitionGBP: 27000,
+    feesLabel: "~£27,000/yr",
     ieltsWaiver: false,
-    entryNote: "60–70%+ in Indian Bachelor's depending on institution tier; IELTS 6.5 (no band under 6.0).",
-    courses: ["MSc Data Science & Analytics", "MSc Embedded Systems Engineering", "MSc Management", "MSc Public Health"],
+    moiAccepted: false,
+    noInitialDeposit: false,
+    entryNote: "60–70%+ in Indian Bachelor's; IELTS 6.5 (no band under 6.0).",
+    courses: ["MSc Data Science & Analytics", "MSc Embedded Systems", "MSc Management", "MSc Public Health"],
     highlight: "Vibrant student city in northern England with lower living costs than London."
   },
   {
     id: "manchester",
+    featured: false,
+    image: "assets/campus-historic.jpg",
     name: "University of Manchester",
     city: "Manchester",
     russell: true,
@@ -144,13 +527,18 @@ const UNIVERSITIES = [
     subjects: ["Business", "Engineering", "Health", "Law"],
     intakes: ["September"],
     tuitionGBP: 31000,
+    feesLabel: "~£31,000/yr",
     ieltsWaiver: false,
-    entryNote: "Strong academic profile (typically 65–75%+); competitive selection for STEM & Business.",
+    moiAccepted: false,
+    noInitialDeposit: false,
+    entryNote: "Strong academic profile (typically 65–75%+); competitive selection.",
     courses: ["MSc Electrical Power Systems", "MSc Business Analytics", "MSc Artificial Intelligence", "MSc Biotechnology"],
     highlight: "World-renowned Russell Group university with a large Indian student community."
   },
   {
     id: "sheffield",
+    featured: false,
+    image: "assets/campus-city.jpg",
     name: "University of Sheffield",
     city: "Sheffield",
     russell: true,
@@ -158,69 +546,18 @@ const UNIVERSITIES = [
     subjects: ["Business", "Engineering", "Health", "Law"],
     intakes: ["September"],
     tuitionGBP: 25500,
+    feesLabel: "~£25,500/yr",
     ieltsWaiver: false,
+    moiAccepted: false,
+    noInitialDeposit: false,
     entryNote: "60–65%+ in Indian Bachelor's / 75–80%+ in 12th; IELTS 6.5 overall typically required.",
     courses: ["MSc Control & Systems Engineering", "MSc Data Science", "MSc Finance", "BEng Electrical Engineering"],
-    highlight: "One of the most affordable major UK cities paired with a top-ranked Engineering faculty."
-  },
-  {
-    id: "portsmouth",
-    name: "University of Portsmouth",
-    city: "Portsmouth",
-    russell: false,
-    levels: ["UG", "PG", "Foundation"],
-    subjects: ["Business", "Engineering", "Law"],
-    intakes: ["September", "January"],
-    tuitionGBP: 17200,
-    ieltsWaiver: true,
-    entryNote: "55–60% in Indian Bachelor's; flexible entry for Engineering & Computing applicants.",
-    courses: ["MSc Electronic & Electrical Engineering", "MSc Project Management", "MSc Cyber Security", "BA Business & Management"],
-    highlight: "Coastal university town with manageable living costs and strong practical labs."
-  },
-  {
-    id: "teesside",
-    name: "Teesside University",
-    city: "Middlesbrough",
-    russell: false,
-    levels: ["UG", "PG", "Foundation"],
-    subjects: ["Business", "Engineering", "Health"],
-    intakes: ["September", "January", "May"],
-    tuitionGBP: 15000,
-    ieltsWaiver: true,
-    entryNote: "50–55%+ in Indian Bachelor's; wide range of affordable Master's with placement-year options.",
-    courses: ["MSc Electrical Power & Energy Systems", "MSc Applied Data Science", "MBA", "MSc Health Sciences"],
-    highlight: "Budget-friendly tuition and one of the lowest student living costs in the UK."
-  },
-  {
-    id: "uel",
-    name: "University of East London",
-    city: "London",
-    russell: false,
-    levels: ["UG", "PG", "Foundation"],
-    subjects: ["Business", "Engineering", "Health", "Law"],
-    intakes: ["September", "January", "May"],
-    tuitionGBP: 15560,
-    ieltsWaiver: true,
-    entryNote: "50–55%+ in Bachelor's / 55–60% in 12th; multiple intakes and scholarship awards.",
-    courses: ["MSc Computer Science", "MSc Finance & Risk", "MSc Engineering Management", "MSc Public Health"],
-    highlight: "Accessible East London location with budget-friendly fees and career support."
-  },
-  {
-    id: "northumbria",
-    name: "Northumbria University",
-    city: "Newcastle upon Tyne",
-    russell: false,
-    levels: ["UG", "PG", "Foundation"],
-    subjects: ["Business", "Engineering", "Health", "Law"],
-    intakes: ["September", "January", "May"],
-    tuitionGBP: 19350,
-    ieltsWaiver: true,
-    entryNote: "55–60% in Indian Bachelor's; offers 2-year Advanced Practice Master's tracks.",
-    courses: ["MSc Electrical Power Engineering", "MSc Business with Financial Management", "MSc Data Science", "LLM Commercial Law"],
-    highlight: "Great balance of affordability, Newcastle student life, and advanced practice options."
+    highlight: "Affordable major UK city paired with a top-ranked Engineering faculty."
   },
   {
     id: "aston",
+    featured: false,
+    image: "assets/campus-health.jpg",
     name: "Aston University",
     city: "Birmingham",
     russell: false,
@@ -228,14 +565,17 @@ const UNIVERSITIES = [
     subjects: ["Business", "Engineering", "Health"],
     intakes: ["September", "January"],
     tuitionGBP: 21500,
+    feesLabel: "~£21,500/yr",
     ieltsWaiver: true,
-    entryNote: "55–60% in Bachelor's; strong focus on placements and graduate employment.",
+    moiAccepted: false,
+    noInitialDeposit: false,
+    entryNote: "55–60% in Bachelor's; strong focus on placements and employability.",
     courses: ["MSc Supply Chain Management", "MSc Smart Electrical Networks", "MSc Business Analytics", "MSc Data Science"],
     highlight: "Central Birmingham campus known for industry links and career-ready degrees."
   }
 ];
 
-const SHORTLIST_KEY = "sahilrana_uk_shortlist_v1";
+const SHORTLIST_KEY = "sahilrana_uk_shortlist_v2";
 
 const state = {
   search: "",
@@ -244,6 +584,8 @@ const state = {
   intake: "all",
   budget: "all",
   featuredOnly: false,
+  moiOnly: false,
+  noInitialOnly: false,
   russellOnly: false,
   waiverOnly: false,
   shortlist: loadShortlist()
@@ -286,6 +628,8 @@ function getFilteredUniversities() {
     if (state.intake !== "all" && !u.intakes.includes(state.intake)) return false;
     if (!matchesBudget(u.tuitionGBP, state.budget)) return false;
     if (state.featuredOnly && !u.featured) return false;
+    if (state.moiOnly && !u.moiAccepted) return false;
+    if (state.noInitialOnly && !u.noInitialDeposit) return false;
     if (state.russellOnly && !u.russell) return false;
     if (state.waiverOnly && !u.ieltsWaiver) return false;
 
@@ -295,6 +639,9 @@ function getFilteredUniversities() {
         u.code || "",
         u.city,
         u.highlight,
+        u.feesLabel || "",
+        u.gapAccepted || "",
+        u.interviewType || "",
         ...u.courses,
         ...u.subjects
       ].join(" ").toLowerCase();
@@ -307,6 +654,7 @@ function getFilteredUniversities() {
 
 // DOM refs
 const featuredGrid = document.getElementById("featuredGrid");
+const compareBody = document.getElementById("compareBody");
 const uniGrid = document.getElementById("uniGrid");
 const resultCount = document.getElementById("resultCount");
 const emptyState = document.getElementById("emptyState");
@@ -320,6 +668,8 @@ const subjectFilter = document.getElementById("subjectFilter");
 const intakeFilter = document.getElementById("intakeFilter");
 const budgetFilter = document.getElementById("budgetFilter");
 const featuredOnly = document.getElementById("featuredOnly");
+const moiOnly = document.getElementById("moiOnly");
+const noInitialOnly = document.getElementById("noInitialOnly");
 const russellOnly = document.getElementById("russellOnly");
 const waiverOnly = document.getElementById("waiverOnly");
 
@@ -327,22 +677,68 @@ function renderFeatured() {
   const featured = UNIVERSITIES.filter((u) => u.featured);
   featuredGrid.innerHTML = featured.map((u) => {
     const saved = state.shortlist.includes(u.id);
+    const img = u.image || "assets/campus-london.jpg";
     return `
-      <article class="featured-card">
-        <span class="uni-code">&#9733; ${u.code}</span>
-        <h3>${u.name}</h3>
-        <p class="uni-city">${u.city}</p>
-        <p class="uni-fee">From ~${formatGBP(u.tuitionGBP)}/yr (${formatINRLakhs(u.tuitionGBP)})</p>
-        <p class="uni-highlight">${u.highlight}</p>
-        <div class="uni-actions">
-          <button type="button" class="btn btn-outline btn-sm" data-details="${u.id}">Details</button>
-          <button type="button" class="btn btn-sm ${saved ? "btn-saved" : "btn-primary"}" data-shortlist="${u.id}">
-            ${saved ? "&#10003; Saved" : "+ Shortlist"}
-          </button>
+      <article class="featured-card tilt-card">
+        <div class="card-media">
+          <img src="${img}" alt="3D campus view representing ${u.name}" loading="lazy">
+          <div class="featured-top-row">
+            <span class="uni-code">&#9733; ${u.code}</span>
+            ${u.noInitialDeposit ? '<span class="mini-pill">No Initial Deposit</span>' : (u.moiAccepted ? '<span class="mini-pill">MOI Accepted</span>' : "")}
+          </div>
+          <div class="card-media-title">
+            <h3>${u.name}</h3>
+            <p class="uni-city">${u.city}</p>
+          </div>
+        </div>
+        <div class="featured-body">
+          <div class="featured-facts">
+            <div>
+              <span>Fees</span>
+              <strong>${u.feesLabel}</strong>
+            </div>
+            <div>
+              <span>Gap Accepted</span>
+              <strong>${u.gapAccepted}</strong>
+            </div>
+            <div>
+              <span>CAS Deposit</span>
+              <strong>${u.casDeposit}</strong>
+            </div>
+            <div>
+              <span>Start Date</span>
+              <strong>${u.startDate}</strong>
+            </div>
+          </div>
+          <p class="featured-subline"><strong>Interview:</strong> ${u.interviewType} &middot; <strong>Intakes:</strong> ${u.intakes.join("/")}</p>
+          <div class="uni-actions">
+            <button type="button" class="btn btn-outline btn-sm" data-details="${u.id}">Full Key Points</button>
+            <button type="button" class="btn btn-sm ${saved ? "btn-saved" : "btn-primary"}" data-shortlist="${u.id}">
+              ${saved ? "&#10003; Saved" : "+ Shortlist"}
+            </button>
+          </div>
         </div>
       </article>
     `;
   }).join("");
+  attachTiltEffects();
+}
+
+function renderCompareTable() {
+  const featured = UNIVERSITIES.filter((u) => u.featured);
+  compareBody.innerHTML = featured.map((u) => `
+    <tr>
+      <td><button type="button" class="table-uni-btn" data-details="${u.id}">${u.name}</button></td>
+      <td>${u.city}</td>
+      <td><strong>${u.feesLabel}</strong><br><small style="color:#5a6577;">${formatINRLakhs(u.tuitionGBP)}</small></td>
+      <td>${u.scholarship}</td>
+      <td>${u.initialDeposit}</td>
+      <td>${u.casDeposit}</td>
+      <td>${u.gapAccepted}</td>
+      <td>${u.interviewType}</td>
+      <td>${u.startDate}</td>
+    </tr>
+  `).join("");
 }
 
 function renderUniversities() {
@@ -358,35 +754,43 @@ function renderUniversities() {
   emptyState.classList.add("hidden");
   uniGrid.innerHTML = list.map((u) => {
     const saved = state.shortlist.includes(u.id);
+    const img = u.image || "assets/campus-city.jpg";
     return `
-      <article class="uni-card ${u.featured ? "is-featured" : ""}">
-        <div class="card-tags">
-          ${u.featured ? '<span class="tag tag-featured">&#9733; Top Pick</span>' : ""}
-          ${u.russell ? '<span class="tag tag-russell">Russell Group</span>' : (!u.featured ? '<span class="tag">Modern UK</span>' : "")}
-          ${u.ieltsWaiver ? '<span class="tag tag-waiver">IELTS Waiver*</span>' : ""}
-        </div>
-        <h3>${u.name}</h3>
-        <p class="uni-city">${u.city}</p>
-        <div class="uni-meta">
-          <div>
-            <span>Approx. Tuition / yr</span>
-            <strong>${formatGBP(u.tuitionGBP)} (${formatINRLakhs(u.tuitionGBP)})</strong>
+      <article class="uni-card tilt-card ${u.featured ? "is-featured" : ""}">
+        <div class="card-media">
+          <img src="${img}" alt="3D campus view representing ${u.name}" loading="lazy">
+          <div class="featured-top-row">
+            ${u.featured ? '<span class="uni-code">&#9733; Partner</span>' : (u.russell ? '<span class="tag tag-russell">Russell Group</span>' : '<span class="tag">Modern UK</span>')}
+            ${u.moiAccepted ? '<span class="mini-pill">MOI</span>' : (u.ieltsWaiver ? '<span class="mini-pill">Waiver*</span>' : "")}
           </div>
-          <div>
-            <span>Intakes</span>
-            <strong>${u.intakes.join(", ")}</strong>
+          <div class="card-media-title">
+            <h3>${u.name}</h3>
+            <p class="uni-city">${u.city}</p>
           </div>
         </div>
-        <p class="uni-courses"><strong>Popular:</strong> ${u.courses.slice(0, 3).join(", ")}</p>
-        <div class="uni-actions">
-          <button type="button" class="btn btn-outline btn-sm" data-details="${u.id}">View Details</button>
-          <button type="button" class="btn btn-sm ${saved ? "btn-saved" : "btn-primary"}" data-shortlist="${u.id}">
-            ${saved ? "&#10003; Shortlisted" : "+ Shortlist"}
-          </button>
+        <div class="uni-card-body">
+          <div class="uni-meta">
+            <div>
+              <span>Fees / yr</span>
+              <strong>${u.feesLabel || formatGBP(u.tuitionGBP)} (${formatINRLakhs(u.tuitionGBP)})</strong>
+            </div>
+            <div>
+              <span>Intakes</span>
+              <strong>${u.intakes.join(", ")}</strong>
+            </div>
+          </div>
+          <p class="uni-courses">${u.highlight}</p>
+          <div class="uni-actions">
+            <button type="button" class="btn btn-outline btn-sm" data-details="${u.id}">View Details</button>
+            <button type="button" class="btn btn-sm ${saved ? "btn-saved" : "btn-primary"}" data-shortlist="${u.id}">
+              ${saved ? "&#10003; Shortlisted" : "+ Shortlist"}
+            </button>
+          </div>
         </div>
       </article>
     `;
   }).join("");
+  attachTiltEffects();
 }
 
 function updateShortlistUI() {
@@ -406,7 +810,7 @@ function updateShortlistUI() {
       <div class="shortlist-item">
         <div>
           <h4>${u.name}</h4>
-          <p>${u.city} &middot; ${formatGBP(u.tuitionGBP)}/yr</p>
+          <p>${u.city} &middot; ${u.feesLabel || formatGBP(u.tuitionGBP)}</p>
         </div>
         <button type="button" class="remove-btn" data-remove="${u.id}">Remove</button>
       </div>
@@ -433,6 +837,8 @@ function resetFilters() {
   state.intake = "all";
   state.budget = "all";
   state.featuredOnly = false;
+  state.moiOnly = false;
+  state.noInitialOnly = false;
   state.russellOnly = false;
   state.waiverOnly = false;
 
@@ -442,6 +848,8 @@ function resetFilters() {
   intakeFilter.value = "all";
   budgetFilter.value = "all";
   featuredOnly.checked = false;
+  moiOnly.checked = false;
+  noInitialOnly.checked = false;
   russellOnly.checked = false;
   waiverOnly.checked = false;
 
@@ -456,38 +864,58 @@ function openModal(id) {
   const u = UNIVERSITIES.find((item) => item.id === id);
   if (!u) return;
   const saved = state.shortlist.includes(u.id);
+
+  const detailsHTML = u.keyPoints
+    ? `
+      <table class="key-points-table">
+        <tbody>
+          ${u.keyPoints.map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join("")}
+        </tbody>
+      </table>
+    `
+    : `
+      <div class="modal-grid">
+        <div class="modal-stat">
+          <span>Indicative Annual Tuition</span>
+          <strong>${formatGBP(u.tuitionGBP)} (${formatINRLakhs(u.tuitionGBP)})</strong>
+        </div>
+        <div class="modal-stat">
+          <span>Available Intakes</span>
+          <strong>${u.intakes.join(", ")}</strong>
+        </div>
+        <div class="modal-stat">
+          <span>Study Levels</span>
+          <strong>${u.levels.join(", ")}</strong>
+        </div>
+        <div class="modal-stat">
+          <span>Subject Areas</span>
+          <strong>${u.subjects.join(", ")}</strong>
+        </div>
+      </div>
+      <p style="font-size:0.9rem; margin-bottom:10px;"><strong>Typical Entry Criteria (India):</strong> ${u.entryNote}</p>
+      <p style="font-size:0.9rem; margin-bottom:6px;"><strong>Popular Courses:</strong></p>
+      <ul style="padding-left:18px; font-size:0.9rem; color:#475569; margin-bottom:18px;">
+        ${u.courses.map((c) => `<li>${c}</li>`).join("")}
+      </ul>
+    `;
+
+  const img = u.image || "assets/campus-london.jpg";
   modalBody.innerHTML = `
-    <div class="card-tags">
-      ${u.featured ? '<span class="tag tag-featured">&#9733; Sahil Rana Top Pick</span>' : ""}
-      ${u.russell ? '<span class="tag tag-russell">Russell Group</span>' : (!u.featured ? '<span class="tag">Modern UK</span>' : "")}
-      ${u.ieltsWaiver ? '<span class="tag tag-waiver">IELTS Waiver Options*</span>' : ""}
-    </div>
-    <h2 id="modalTitle">${u.name}</h2>
-    <p class="uni-city">${u.city}</p>
-    <p style="font-size:0.94rem; color:#334155;">${u.highlight}</p>
-    <div class="modal-grid">
-      <div class="modal-stat">
-        <span>Indicative Annual Tuition</span>
-        <strong>${formatGBP(u.tuitionGBP)} (${formatINRLakhs(u.tuitionGBP)})</strong>
-      </div>
-      <div class="modal-stat">
-        <span>Available Intakes</span>
-        <strong>${u.intakes.join(", ")}</strong>
-      </div>
-      <div class="modal-stat">
-        <span>Study Levels</span>
-        <strong>${u.levels.join(", ")}</strong>
-      </div>
-      <div class="modal-stat">
-        <span>Subject Areas</span>
-        <strong>${u.subjects.join(", ")}</strong>
+    <div class="modal-banner">
+      <img src="${img}" alt="3D campus view for ${u.name}">
+      <div class="modal-banner-info">
+        <div class="card-tags" style="margin-bottom:6px;">
+          ${u.featured ? '<span class="uni-code">&#9733; Sahil Rana Partner</span>' : ""}
+          ${u.russell ? '<span class="tag tag-russell">Russell Group</span>' : (!u.featured ? '<span class="tag">Modern UK</span>' : "")}
+          ${u.moiAccepted ? '<span class="mini-pill">MOI Accepted</span>' : ""}
+          ${u.noInitialDeposit ? '<span class="mini-pill">No Initial Deposit</span>' : ""}
+        </div>
+        <h2 id="modalTitle">${u.name}</h2>
+        <p class="uni-city">${u.city}</p>
       </div>
     </div>
-    <p style="font-size:0.9rem; margin-bottom:10px;"><strong>Typical Entry Criteria (India):</strong> ${u.entryNote}</p>
-    <p style="font-size:0.9rem; margin-bottom:6px;"><strong>Popular Courses:</strong></p>
-    <ul style="padding-left:18px; font-size:0.9rem; color:#475569; margin-bottom:18px;">
-      ${u.courses.map((c) => `<li>${c}</li>`).join("")}
-    </ul>
+    <p style="font-size:0.93rem; color:#334155;">${u.highlight}</p>
+    ${detailsHTML}
     <button type="button" class="btn btn-full ${saved ? "btn-saved" : "btn-primary"}" id="modalShortlistBtn">
       ${saved ? "&#10003; Shortlisted (Click to Remove)" : "+ Add to Shortlist"}
     </button>
@@ -506,55 +934,20 @@ function closeModal() {
 
 // Drawer
 const shortlistDrawer = document.getElementById("shortlistDrawer");
+function openDrawer() { shortlistDrawer.classList.remove("hidden"); }
+function closeDrawer() { shortlistDrawer.classList.add("hidden"); }
 
-function openDrawer() {
-  shortlistDrawer.classList.remove("hidden");
-}
-
-function closeDrawer() {
-  shortlistDrawer.classList.add("hidden");
-}
-
-// Event Listeners
-searchInput.addEventListener("input", (e) => {
-  state.search = e.target.value;
-  renderUniversities();
-});
-
-levelFilter.addEventListener("change", (e) => {
-  state.level = e.target.value;
-  renderUniversities();
-});
-
-subjectFilter.addEventListener("change", (e) => {
-  state.subject = e.target.value;
-  renderUniversities();
-});
-
-intakeFilter.addEventListener("change", (e) => {
-  state.intake = e.target.value;
-  renderUniversities();
-});
-
-budgetFilter.addEventListener("change", (e) => {
-  state.budget = e.target.value;
-  renderUniversities();
-});
-
-featuredOnly.addEventListener("change", (e) => {
-  state.featuredOnly = e.target.checked;
-  renderUniversities();
-});
-
-russellOnly.addEventListener("change", (e) => {
-  state.russellOnly = e.target.checked;
-  renderUniversities();
-});
-
-waiverOnly.addEventListener("change", (e) => {
-  state.waiverOnly = e.target.checked;
-  renderUniversities();
-});
+// Events
+searchInput.addEventListener("input", (e) => { state.search = e.target.value; renderUniversities(); });
+levelFilter.addEventListener("change", (e) => { state.level = e.target.value; renderUniversities(); });
+subjectFilter.addEventListener("change", (e) => { state.subject = e.target.value; renderUniversities(); });
+intakeFilter.addEventListener("change", (e) => { state.intake = e.target.value; renderUniversities(); });
+budgetFilter.addEventListener("change", (e) => { state.budget = e.target.value; renderUniversities(); });
+featuredOnly.addEventListener("change", (e) => { state.featuredOnly = e.target.checked; renderUniversities(); });
+moiOnly.addEventListener("change", (e) => { state.moiOnly = e.target.checked; renderUniversities(); });
+noInitialOnly.addEventListener("change", (e) => { state.noInitialOnly = e.target.checked; renderUniversities(); });
+russellOnly.addEventListener("change", (e) => { state.russellOnly = e.target.checked; renderUniversities(); });
+waiverOnly.addEventListener("change", (e) => { state.waiverOnly = e.target.checked; renderUniversities(); });
 
 document.getElementById("resetFiltersBtn").addEventListener("click", resetFilters);
 document.getElementById("emptyResetBtn").addEventListener("click", resetFilters);
@@ -572,25 +965,20 @@ function handleCardClick(e) {
 }
 
 featuredGrid.addEventListener("click", handleCardClick);
+compareBody.addEventListener("click", handleCardClick);
 uniGrid.addEventListener("click", handleCardClick);
 
 shortlistBody.addEventListener("click", (e) => {
   const removeBtn = e.target.closest("[data-remove]");
-  if (removeBtn) {
-    toggleShortlist(removeBtn.dataset.remove);
-  }
+  if (removeBtn) toggleShortlist(removeBtn.dataset.remove);
 });
 
 document.getElementById("closeModalBtn").addEventListener("click", closeModal);
-uniModal.addEventListener("click", (e) => {
-  if (e.target === uniModal) closeModal();
-});
+uniModal.addEventListener("click", (e) => { if (e.target === uniModal) closeModal(); });
 
 document.getElementById("openShortlistBtn").addEventListener("click", openDrawer);
 document.getElementById("closeShortlistBtn").addEventListener("click", closeDrawer);
-shortlistDrawer.addEventListener("click", (e) => {
-  if (e.target === shortlistDrawer) closeDrawer();
-});
+shortlistDrawer.addEventListener("click", (e) => { if (e.target === shortlistDrawer) closeDrawer(); });
 
 document.getElementById("clearShortlistBtn").addEventListener("click", () => {
   state.shortlist = [];
@@ -604,7 +992,6 @@ document.getElementById("sendShortlistBtn").addEventListener("click", () => {
   const names = state.shortlist
     .map((id) => UNIVERSITIES.find((u) => u.id === id)?.name)
     .filter(Boolean);
-
   if (names.length > 0) {
     document.getElementById("stuShortlist").value = `Shortlisted universities: ${names.join(", ")}`;
   }
@@ -618,68 +1005,58 @@ document.getElementById("quickMatchForm").addEventListener("submit", (e) => {
   state.level = document.getElementById("quickLevel").value;
   state.subject = document.getElementById("quickSubject").value;
   state.budget = document.getElementById("quickBudget").value;
-
   levelFilter.value = state.level;
   subjectFilter.value = state.subject;
   budgetFilter.value = state.budget;
-
   renderUniversities();
   document.getElementById("finder").scrollIntoView({ behavior: "smooth" });
 });
 
-// Eligibility Checker
+// Partner Eligibility Checker
 document.getElementById("eligibilityForm").addEventListener("submit", (e) => {
   e.preventDefault();
-  const qual = document.getElementById("eligQual").value;
+  const level = document.getElementById("eligQual").value;
   const pct = Number(document.getElementById("eligPercent").value);
-  const ielts = document.getElementById("eligIelts").value;
+  const gap = Number(document.getElementById("eligGap").value);
+  const board = document.getElementById("eligBoard").value;
   const resultBox = document.getElementById("eligResult");
 
-  if (!pct || pct < 35 || pct > 100) {
-    resultBox.innerHTML = `<p style="color:#b91c1c;">Please enter a valid percentage between 35 and 100.</p>`;
+  if (!pct || pct < 35 || pct > 100 || Number.isNaN(gap) || gap < 0) {
+    resultBox.innerHTML = `<p style="color:#b91c1c;">Please enter a valid academic percentage (35–100) and gap years (0 or more).</p>`;
     return;
   }
 
-  let heading = "";
-  let message = "";
-  let presetBudget = "all";
-  let presetWaiver = false;
+  const partners = UNIVERSITIES.filter((u) => u.featured);
+  const matches = partners.filter((u) => {
+    const minPct = level === "UG" ? u.minUG : u.minPG;
+    const maxGap = level === "UG" ? u.maxGapUG : u.maxGapPG;
+    return pct >= minPct && gap <= maxGap;
+  });
 
-  if (pct >= 70 && (ielts === "7.0" || ielts === "6.5")) {
-    heading = "Strong Match: Russell Group & Top Modern UK Universities";
-    message = "Your profile is competitive for leading UK institutions including Birmingham, Leeds, Manchester, and Sheffield, as well as merit scholarships.";
-  } else if (pct >= 58) {
-    heading = "Great Match: Modern UK Universities & Select Russell Group Courses";
-    message = "You are well positioned for Greenwich, Coventry, Northumbria, Aston, Hertfordshire, and Portsmouth. With IELTS 6.5+, select Russell Group courses may also be open.";
-    presetWaiver = ielts === "none";
-  } else {
-    heading = "Recommended Match: Pathway / Foundation & Flexible-Entry Universities";
-    message = qual === "diploma"
-      ? "With a diploma, you can explore top-up Bachelor's degrees or Foundation pathways at universities like Teesside, UEL, and Hertfordshire."
-      : "Consider Foundation/Pre-Master's pathways or flexible-entry modern universities like Teesside, UEL, and Hertfordshire—especially with strong work experience or SOP.";
-    presetBudget = "low";
-    presetWaiver = ielts === "none";
+  if (matches.length === 0) {
+    resultBox.innerHTML = `
+      <h3>No direct partner match for ${pct}% with a ${gap}-year gap (${level}).</h3>
+      <p style="font-size:0.9rem; color:#475569;">Book a quick profile review—Foundation pathways, work-experience waivers, or alternative intakes may still apply.</p>
+    `;
+    return;
   }
 
-  const waiverTip = ielts === "none"
-    ? " Since you don't have IELTS yet, we highlighted waiver-friendly universities—your Class 12th English marks or an online test may qualify."
-    : "";
+  const boardNote = board === "hr_pb"
+    ? " For HR/PB boards, most direct English waivers are excluded—IELTS/PTE (or ARU's EA Test) is typically needed."
+    : (board === "other_state" ? " Check each university's state-board English waiver rule (e.g., ARU requires EA Test; RCL excludes UP/UK/RAJ/HR/PB)." : " CBSE/CISCE English waiver rules are supported across most matches above (check min % per university).");
 
   resultBox.innerHTML = `
-    <h3>${heading}</h3>
-    <p>${message}${waiverTip}</p>
-    <button type="button" class="btn btn-primary btn-sm" id="applyEligFilterBtn">View Matching Universities</button>
+    <h3>${matches.length} Matching Partner ${matches.length === 1 ? "University" : "Universities"} (${level}, ${pct}%, ${gap} yr gap)</h3>
+    <p style="font-size:0.88rem; color:#475569;">${boardNote}</p>
+    <div class="match-list">
+      ${matches.map((u) => `
+        <div class="match-chip">
+          <strong>${u.code} &mdash; ${u.feesLabel}</strong>
+          <small>Gap: ${u.gapAccepted} &middot; ${u.interviewType}</small>
+        </div>
+      `).join("")}
+    </div>
   `;
-
-  document.getElementById("applyEligFilterBtn").addEventListener("click", () => {
-    resetFilters();
-    state.budget = presetBudget;
-    state.waiverOnly = presetWaiver;
-    budgetFilter.value = presetBudget;
-    waiverOnly.checked = presetWaiver;
-    renderUniversities();
-    document.getElementById("finder").scrollIntoView({ behavior: "smooth" });
-  });
 });
 
 // Counseling Inquiry Form
@@ -708,7 +1085,6 @@ mobileMenuBtn.addEventListener("click", () => {
   const isOpen = navLinks.classList.toggle("open");
   mobileMenuBtn.setAttribute("aria-expanded", String(isOpen));
 });
-
 navLinks.addEventListener("click", () => {
   navLinks.classList.remove("open");
   mobileMenuBtn.setAttribute("aria-expanded", "false");
@@ -721,8 +1097,28 @@ document.addEventListener("keydown", (e) => {
   }
 });
 
+// Subtle 3D tilt hover effect (desktop pointers only)
+function attachTiltEffects() {
+  if (window.matchMedia("(hover: none)").matches) return;
+  document.querySelectorAll(".tilt-card").forEach((card) => {
+    if (card.dataset.tiltBound) return;
+    card.dataset.tiltBound = "1";
+    card.addEventListener("mousemove", (e) => {
+      const rect = card.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      card.style.transform = `perspective(1000px) rotateX(${(-y * 5).toFixed(2)}deg) rotateY(${(x * 5).toFixed(2)}deg) translateY(-4px)`;
+    });
+    card.addEventListener("mouseleave", () => {
+      card.style.transform = "";
+    });
+  });
+}
+
 // Init
 document.getElementById("currentYear").textContent = new Date().getFullYear();
 updateShortlistUI();
 renderFeatured();
+renderCompareTable();
 renderUniversities();
+attachTiltEffects();
