@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahil Rana — UK Study Portal for Indian Students</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="#top" class="brand" aria-label="Sahil Rana Home">
+        <span class="brand-mark" aria-hidden="true">SR</span>
+        <span class="brand-text">Sahil <strong>Rana</strong> <small class="brand-sub">UK Study</small></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#finder">Find Universities</a>
+        <a href="#eligibility">Eligibility Check</a>
+        <a href="#journey">How It Works</a>
+        <a href="#faq">FAQ</a>
+        <a href="#counseling">Free Counseling</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="shortlist-btn" id="openShortlistBtn" aria-label="Open university shortlist">
+          Shortlist <span class="badge" id="shortlistCount">0</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          &#9776;
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Sahil Rana &middot; India &rarr; UK Admissions</span>
+          <h1>Find the right UK university, without the confusion.</h1>
+          <p class="hero-sub">
+            Compare top UK universities—featuring <strong>UWL</strong>, <strong>Leicester</strong>, <strong>ARU</strong>, and <strong>HSU</strong>—by budget, intake, study level, and subject. Built specifically for Indian students.
+          </p>
+          <div class="hero-cta">
+            <a href="#featured" class="btn btn-primary">Explore Top Picks</a>
+            <a href="#counseling" class="btn btn-ghost">Book Free Guidance</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>4 Core</strong>
+              <span>Specialist UK Partners</span>
+            </div>
+            <div>
+              <strong>16+</strong>
+              <span>UK Universities Listed</span>
+            </div>
+            <div>
+              <strong>3 Intakes</strong>
+              <span>Jan &middot; May &middot; Sept</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Quick university match">
+          <h2>Quick University Match</h2>
+          <p class="card-muted">Jump straight to universities that fit your plan.</p>
+          <form id="quickMatchForm" class="quick-form">
+            <label>
+              Study Level
+              <select id="quickLevel">
+                <option value="all">Any Level</option>
+                <option value="UG">Undergraduate (Bachelor's)</option>
+                <option value="PG">Postgraduate (Master's)</option>
+                <option value="Foundation">Foundation / Pathway</option>
+              </select>
+            </label>
+            <label>
+              Preferred Subject
+              <select id="quickSubject">
+                <option value="all">Any Subject</option>
+                <option value="Business">Business &amp; Management</option>
+                <option value="Engineering">Engineering &amp; IT</option>
+                <option value="Health">Health &amp; Life Sciences</option>
+                <option value="Law">Law &amp; Social Sciences</option>
+              </select>
+            </label>
+            <label>
+              Approx. Annual Tuition Budget
+              <select id="quickBudget">
+                <option value="all">Any Budget</option>
+                <option value="low">Under &pound;16,000 (~&#8377;17L)</option>
+                <option value="mid">&pound;16,000 &ndash; &pound;24,000 (~&#8377;17L&ndash;25.5L)</option>
+                <option value="high">Above &pound;24,000 (~&#8377;25.5L+)</option>
+              </select>
+            </label>
+            <button type="submit" class="btn btn-primary btn-full">Show Matching Universities</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Specialist Universities -->
+    <section id="featured" class="section featured-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Sahil Rana&rsquo;s Specialist Focus</span>
+            <h2>Top UK Partner Universities</h2>
+            <p class="section-desc">
+              Hand-picked UK universities we know inside out—strong student support, clear admissions guidance, and great opportunities for Indian applicants.
+            </p>
+          </div>
+        </div>
+        <div class="featured-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- University Finder -->
+    <section id="finder" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Interactive Directory</span>
+            <h2>Explore UK Universities</h2>
+            <p class="section-desc">
+              Filter by course area, intake, tuition band, or IELTS options. Click <strong>+ Shortlist</strong> to save universities and send them for free application guidance.
+            </p>
+          </div>
+          <p class="result-count" id="resultCount">Showing 16 universities</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="search-wrap">
+            <input type="search" id="searchInput" placeholder="Search by university, city, or course (e.g., Data Science, London, MBA)..." aria-label="Search UK universities">
+          </div>
+          <select id="levelFilter" aria-label="Filter by study level">
+            <option value="all">All Levels</option>
+            <option value="UG">Undergraduate</option>
+            <option value="PG">Postgraduate</option>
+            <option value="Foundation">Foundation</option>
+          </select>
+          <select id="subjectFilter" aria-label="Filter by subject">
+            <option value="all">All Subjects</option>
+            <option value="Business">Business &amp; Management</option>
+            <option value="Engineering">Engineering &amp; IT</option>
+            <option value="Health">Health &amp; Life Sciences</option>
+            <option value="Law">Law &amp; Social Sciences</option>
+          </select>
+          <select id="intakeFilter" aria-label="Filter by intake">
+            <option value="all">All Intakes</option>
+            <option value="September">September Intake</option>
+            <option value="January">January Intake</option>
+            <option value="May">May Intake</option>
+          </select>
+          <select id="budgetFilter" aria-label="Filter by budget">
+            <option value="all">Any Tuition</option>
+            <option value="low">Under &pound;16,000</option>
+            <option value="mid">&pound;16,000 &ndash; &pound;24,000</option>
+            <option value="high">Above &pound;24,000</option>
+          </select>
+          <button type="button" class="btn btn-outline btn-sm" id="resetFiltersBtn">Reset</button>
+        </div>
+
+        <div class="checkbox-row">
+          <label class="checkbox-pill pill-featured">
+            <input type="checkbox" id="featuredOnly">
+            <span>&#9733; Sahil Rana&rsquo;s Picks</span>
+          </label>
+          <label class="checkbox-pill">
+            <input type="checkbox" id="russellOnly">
+            <span>Russell Group Only</span>
+          </label>
+          <label class="checkbox-pill">
+            <input type="checkbox" id="waiverOnly">
+            <span>IELTS Waiver Options*</span>
+          </label>
+          <span class="fx-note">*Tuition &amp; INR figures (~&#8377;106/GBP) and waiver rules are indicative; verify exact course offers during counseling.</span>
+        </div>
+
+        <div class="uni-grid" id="uniGrid" aria-live="polite"></div>
+
+        <div class="empty-state hidden" id="emptyState">
+          <h3>No universities match your current filters.</h3>
+          <p>Try widening your budget range, changing the intake, or clearing the search box.</p>
+          <button type="button" class="btn btn-primary" id="emptyResetBtn">Show All Universities</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Eligibility Estimator -->
+    <section id="eligibility" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Instant Check</span>
+            <h2>Quick UK Eligibility Checker</h2>
+            <p class="section-desc">Enter your academic score and English level to see which tier of UK universities typically matches your profile.</p>
+          </div>
+        </div>
+
+        <div class="eligibility-box">
+          <form id="eligibilityForm" class="elig-form">
+            <label>
+              Highest Completed Qualification
+              <select id="eligQual">
+                <option value="12th">Class 12th (CBSE / HBSE / State Board / ISC)</option>
+                <option value="bachelor">Bachelor's Degree (3 or 4 Years)</option>
+                <option value="diploma">Polytechnic / Diploma</option>
+              </select>
+            </label>
+            <label>
+              Academic Score (%)
+              <input type="number" id="eligPercent" min="35" max="100" step="1" placeholder="e.g., 68" required>
+            </label>
+            <label>
+              IELTS Score (or expected)
+              <select id="eligIelts">
+                <option value="7.0">7.0+ Overall</option>
+                <option value="6.5" selected>6.5 Overall</option>
+                <option value="6.0">6.0 Overall</option>
+                <option value="none">No IELTS yet (12th English / Planning)</option>
+              </select>
+            </label>
+            <button type="submit" class="btn btn-primary">Check My Match</button>
+          </form>
+
+          <div class="elig-result" id="eligResult" aria-live="polite">
+            <p class="elig-placeholder">Fill in your details and click <strong>Check My Match</strong> for instant guidance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- India -> UK Journey -->
+    <section id="journey" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Simple Process</span>
+            <h2>Your 5-Step Journey from India to the UK</h2>
+            <p class="section-desc">From shortlisting your ideal course to landing on campus—we keep every milestone clear and stress-free.</p>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>Profile Review</h3>
+            <p>We review your marksheets, academic gap (if any), English score, career goal, and total budget.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>University Shortlist</h3>
+            <p>Pick 3–5 safe, target, and ambitious UK universities tailored to your preferred city and intake.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>SOP &amp; Applications</h3>
+            <p>Get help drafting a strong Statement of Purpose, organizing LORs, and submitting applications.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">04</span>
+            <h3>Offer Letter &amp; CAS</h3>
+            <p>Compare conditional or unconditional offers, prepare financial documents, and secure your CAS.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">05</span>
+            <h3>UK Student Visa</h3>
+            <p>Complete IHS, TB test, biometrics, and pre-departure briefing before flying to the UK.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-alt">
+      <div class="container narrow">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Common Questions</span>
+            <h2>Frequently Asked Questions</h2>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Which UK intake is best for Indian students?</summary>
+            <p><strong>September</strong> is the main intake with the widest choice of courses and scholarships. <strong>January</strong> is great for many popular Master's and selected UG programs. <strong>May</strong> has limited programs, mostly at modern universities.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I apply to UK universities without IELTS?</summary>
+            <p>Yes—several UK universities offer IELTS waivers based on Class 12th English marks (typically 70%+ in CBSE/ISC or select state boards) or an internal online English assessment. Exact rules vary by course and university.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What documents are needed to apply from India?</summary>
+            <p>Usually: Passport copy, 10th &amp; 12th marksheets, Bachelor's degree &amp; transcripts (for PG), updated CV, Statement of Purpose (SOP), 1–2 Letters of Recommendation (LORs), and English test scorecard (if applicable).</p>
+          </details>
+          <details class="faq-item">
+            <summary>What is the approximate living cost for a UK student visa?</summary>
+            <p>For UK Student Visa financial proof, students generally need to show tuition balance plus 9 months of living funds—higher for London than for cities outside London. Confirm the latest UKVI thresholds before applying.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Counseling Form -->
+    <section id="counseling" class="section">
+      <div class="container counseling-grid">
+        <div class="counseling-info">
+          <span class="section-kicker">Free 1-on-1 Support</span>
+          <h2>Get Personalized UK Admission Guidance</h2>
+          <p>
+            Share your profile and shortlisted universities. We will get back to you with tailored course options, scholarship eligibility, and document guidance.
+          </p>
+
+          <div class="contact-card">
+            <h3>Sahil Rana &mdash; Direct Contact <span class="tag-edit">Edit with your details</span></h3>
+            <ul>
+              <li><strong>Consultant:</strong> Sahil Rana (UK Student Recruitment)</li>
+              <li><strong>Phone / WhatsApp:</strong> +91 XXXXX XXXXX</li>
+              <li><strong>Email:</strong> admissions@sahilranauk.in</li>
+              <li><strong>Office:</strong> Your City, India (Online &amp; In-Person)</li>
+            </ul>
+          </div>
+        </div>
+
+        <form id="inquiryForm" class="inquiry-form" novalidate>
+          <div class="form-row-2">
+            <label>
+              Full Name *
+              <input type="text" id="stuName" placeholder="Your full name" required>
+            </label>
+            <label>
+              Phone / WhatsApp *
+              <input type="tel" id="stuPhone" placeholder="+91 98765 43210" required>
+            </label>
+          </div>
+          <div class="form-row-2">
+            <label>
+              Email Address *
+              <input type="email" id="stuEmail" placeholder="you@example.com" required>
+            </label>
+            <label>
+              Preferred Intake
+              <select id="stuIntake">
+                <option value="September 2027">September 2027</option>
+                <option value="January 2027">January 2027</option>
+                <option value="May 2027">May 2027</option>
+                <option value="Not Sure Yet">Not Sure Yet</option>
+              </select>
+            </label>
+          </div>
+          <div class="form-row-2">
+            <label>
+              Current Qualification
+              <select id="stuQual">
+                <option value="Class 12th">Class 12th</option>
+                <option value="Bachelor's Degree">Bachelor's Degree</option>
+                <option value="Diploma / Polytechnic">Diploma / Polytechnic</option>
+                <option value="Master's Degree">Master's Degree</option>
+              </select>
+            </label>
+            <label>
+              IELTS Status
+              <select id="stuIelts">
+                <option value="Not taken yet">Not taken yet</option>
+                <option value="Looking for waiver">Looking for IELTS waiver</option>
+                <option value="Score 6.0">Score 6.0</option>
+                <option value="Score 6.5+">Score 6.5+</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Shortlisted Universities / Notes
+            <textarea id="stuShortlist" rows="3" placeholder="Shortlist universities above or type your preferred course and city..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-full">Request Free Counseling</button>
+          <p class="form-note" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>&copy; <span id="currentYear"></span> Sahil Rana &mdash; UK Study Portal. Built for Indian students exploring UK higher education.</p>
+      <p class="footer-note">Fees, intakes, and entry criteria shown are indicative. Confirm official details with each university.</p>
+    </div>
+  </footer>
+
+  <!-- University Detail Modal -->
+  <div class="modal-backdrop hidden" id="uniModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close details">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Shortlist Drawer -->
+  <div class="drawer-backdrop hidden" id="shortlistDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h2 id="drawerTitle">Your Shortlist (<span id="drawerCount">0</span>)</h2>
+        <button type="button" class="modal-close" id="closeShortlistBtn" aria-label="Close shortlist">&times;</button>
+      </div>
+      <div class="drawer-body" id="shortlistBody"></div>
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-primary btn-full" id="sendShortlistBtn">Send Shortlist for Free Guidance</button>
+        <button type="button" class="btn btn-outline btn-full" id="clearShortlistBtn">Clear Shortlist</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
